@@ -1,0 +1,20 @@
+{
+  "id": "15-6",
+  "chapter_id": 15,
+  "chapter_title": "Generating Data",
+  "title": "Automatic Labels",
+  "prompt_md": "## Exercise 15-6: Automatic Labels\n\nModify die.py and dice_visual.py by replacing the list\nwe used to set the value of hist.x_labels with a loop to generate this list auto -\nmatically . If you\u2019re comfortable with list comprehensions, try replacing the other\nfor loops in die_visual.py and dice_visual.py with comprehensions as well .\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch15/ex_15_6.py"
+  },
+  "hints": [
+    "Implement the 'Automatic Labels' feature in your project files.",
+    "Import matplotlib.pyplot as plt; plot a small dataset before scaling up.",
+    "Label axes and set an appropriate figure size for readability."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 354
+}

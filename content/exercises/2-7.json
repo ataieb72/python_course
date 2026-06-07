@@ -1,0 +1,20 @@
+{
+  "id": "2-7",
+  "chapter_id": 2,
+  "chapter_title": "Variables and Simple Data Types",
+  "title": "Stripping Names",
+  "prompt_md": "## Exercise 2-7: Stripping Names\n\nStore a person\u2019s name, and include some whitespace\ncharacters at the beginning and end of the name  . Make sure you use each\ncharacter combination,\n\"\\t\" and \"\\n\", at least once .\nPrint the name once, so the whitespace around the name is displayed  .\nThen print the name using each of the three stripping functions, lstrip(),\nrstrip(), and strip() .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch02/ex_2_7.py"
+  },
+  "hints": [
+    "name = \"  ada  \"\nprint(name.strip())",
+    "Start with a variable assignment, then use print() or a string method.",
+    "Match the exact string the exercise expects, including capitalization."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 52
+}

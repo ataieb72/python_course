@@ -1,0 +1,20 @@
+{
+  "id": "6-4",
+  "chapter_id": 6,
+  "chapter_title": "Dictionaries",
+  "title": "Glossary 2",
+  "prompt_md": "## Exercise 6-4: Glossary 2\n\nNow that you know how to loop through a dictionary, clean\nup the code from Exercise 6-3 (page 102) by replacing your series of print\nstatements with a loop that runs through the dictionary\u2019s keys and values .\nWhen you\u2019re sure that your loop works, add five more Python terms to your\nglossary . When you run your program again, these new words and meanings\nshould automatically be included in the output  .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch06/ex_6_4.py"
+  },
+  "hints": [
+    "Add five more terms to your glossary dictionary.",
+    "Create the dictionary, then loop with .items() to print pairs.",
+    "Use f-strings when printing dictionary items for readable output."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 128
+}

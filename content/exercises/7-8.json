@@ -1,0 +1,20 @@
+{
+  "id": "7-8",
+  "chapter_id": 7,
+  "chapter_title": "User Input and while Loops",
+  "title": "Deli",
+  "prompt_md": "## Exercise 7-8: Deli\n\nMake a list called sandwich_orders and fill it with the names of vari-\nous sandwiches . Then make an empty list called finished_sandwiches . Loop\nthrough the list of sandwich orders and print a message for each order, such\nas I made your tuna sandwich. As each sandwich is made, move it to the list\nof finished sandwiches . After all the sandwiches have been made, print a\nmessage listing each sandwich that was made  .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch07/ex_7_8.py"
+  },
+  "hints": [
+    "sandwich_orders = [\"tuna\", \"pastrami\"]\nwhile sandwich_orders: ...",
+    "Wrap input() in a loop or condition; test with the sample inputs.",
+    "For while loops with input, include a quit/break condition."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 150
+}

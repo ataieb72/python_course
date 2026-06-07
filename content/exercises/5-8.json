@@ -1,0 +1,20 @@
+{
+  "id": "5-8",
+  "chapter_id": 5,
+  "chapter_title": "if Statements",
+  "title": "Hello Admin",
+  "prompt_md": "## Exercise 5-8: Hello Admin\n\nMake a list of five or more usernames, including the name\n'admin' . Imagine you are writing code that will print a greeting to each user\nafter they log in to a website  . Loop through the list, and print a greeting to\neach user:\n\u2022\t If the username is 'admin', print a special greeting, such as Hello admin,\nwould you like to see a status report?\n\u2022\t Otherwise, print a generic greeting, such as Hello Eric, thank you for log -\nging in again.",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch05/ex_5_8.py"
+  },
+  "hints": [
+    "for user in users:\n    if user == 'admin': ...",
+    "Write one if/elif chain for a single case before expanding.",
+    "Test both True and False branches with different variable values."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 108
+}

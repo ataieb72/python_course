@@ -1,0 +1,20 @@
+{
+  "id": "3-9",
+  "chapter_id": 3,
+  "chapter_title": "Introducing Lists",
+  "title": "Dinner Guests",
+  "prompt_md": "## Exercise 3-9: Dinner Guests\n\nWorking with one of the programs from Exercises 3-4\nthrough 3-7 (page 46), use len() to print a message indicating the number\nof people you are inviting to dinner .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch03/ex_3_9.py"
+  },
+  "hints": [
+    "print(f'I am inviting {len(guests)} people.')",
+    "Build a small list first, then loop or index into it.",
+    "Use descriptive list names and print each element on its own line."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 70
+}

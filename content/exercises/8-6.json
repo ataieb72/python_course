@@ -1,0 +1,20 @@
+{
+  "id": "8-6",
+  "chapter_id": 8,
+  "chapter_title": "Functions",
+  "title": "City Names",
+  "prompt_md": "## Exercise 8-6: City Names\n\nWrite a function called city_country() that takes in the name\nof a city and its country . The function should return a string formatted like this:\n\"Santiago, Chile\"\nCall your function with at least three city-country pairs, and print the value\nthat\u2019s returned .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch08/ex_8_6.py"
+  },
+  "hints": [
+    "def city_country(city, country):\n    return f'{city}, {country}'",
+    "Define the function, call it once, and check the return value.",
+    "Use default parameter values where the exercise suggests them."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 166
+}

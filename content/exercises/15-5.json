@@ -1,0 +1,20 @@
+{
+  "id": "15-5",
+  "chapter_id": 15,
+  "chapter_title": "Generating Data",
+  "title": "Refactoring",
+  "prompt_md": "## Exercise 15-5: Refactoring\n\nThe method fill_walk() is lengthy . Create a new method\ncalled get_step() to determine the direction and distance for each step, and\nthen calculate the step . You should end up with two calls to get_step() in\nfill_walk():\nx_step = get_step()\ny_step = get_step()\nThis refactoring should reduce the size of fill_walk() and make the\nmethod easier to read and understand  .\nr olling dice with Pygal\nIn this section we\u2019ll use the Python visualization package Pygal to produce\nscalable vector graphics files. These are useful in visualizations that are\npresented on differently sized screens because they scale automatically to\nfit the viewer\u2019s screen. If you plan to use your visualizations online, consider\nusing Pygal so your work will look good on any device people use to view\nyour visualizations.\nIn this project we\u2019ll analyze the results of rolling dice. If you roll one\nregular six-sided die, you have an equal chance of rolling any of the num -\nbers from 1 through 6. However, when using two dice, you\u2019re more likely to\nroll certain numbers rather than others. We\u2019ll try to determine which num -\nbers are most likely to occur by generating a data set that represents rolling\ndice. Then we\u2019ll plot the results of a large number of rolls to determine\nwhich results are more likely than others.\nThe study of rolling dice is often used in mathematics to explain various\ntypes of data analysis. But it also has real-world applications in casinos and\nother gambling scenarios, as well as in the way games like Monopoly and\nmany role-playing games are played.\n\nInstalling Pygal\nInstall Pygal with pip. (If you haven\u2019t used pip yet, see \u201cInstalling Python\nPackages with pip\u201d on page 237.)\nOn Linux and OS X, this should be something like:\npip install --user pygal\nOn Windows, this should be:\npython -m pip install --user pygal\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch15/ex_15_5.py"
+  },
+  "hints": [
+    "Implement the 'Refactoring' feature in your project files.",
+    "Import matplotlib.pyplot as plt; plot a small dataset before scaling up.",
+    "Label axes and set an appropriate figure size for readability."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 354
+}

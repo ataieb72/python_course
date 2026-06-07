@@ -1,0 +1,20 @@
+{
+  "id": "4-5",
+  "chapter_id": 4,
+  "chapter_title": "Working with Lists",
+  "title": "Summing a Million",
+  "prompt_md": "## Exercise 4-5: Summing a Million\n\nMake a list of the numbers from one to one million,\nand then use min() and max() to make sure your list actually starts at one and\nends at one million . Also, use the sum() function to see how quickly Python can\nadd a million numbers .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch04/ex_4_5.py"
+  },
+  "hints": [
+    "print(min(numbers)) and print(max(numbers)) for a million-number range.",
+    "Use range() or slicing \u2014 print one item at a time to verify.",
+    "For large ranges, confirm the first and last values look correct."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 86
+}

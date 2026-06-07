@@ -1,0 +1,20 @@
+{
+  "id": "6-1",
+  "chapter_id": 6,
+  "chapter_title": "Dictionaries",
+  "title": "Person",
+  "prompt_md": "## Exercise 6-1: Person\n\nUse a dictionary to store information about a person you know .\nStore their first name, last name, age, and the city in which they live . You\nshould have keys such as first_name, last_name, age, and city . Print each\npiece of information stored in your dictionary .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch06/ex_6_1.py"
+  },
+  "hints": [
+    "person = {'first_name': 'Ada', 'last_name': 'Lovelace', 'age': 36}",
+    "Create the dictionary, then loop with .items() to print pairs.",
+    "Use f-strings when printing dictionary items for readable output."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 128
+}

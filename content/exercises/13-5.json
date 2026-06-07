@@ -1,0 +1,20 @@
+{
+  "id": "13-5",
+  "chapter_id": 13,
+  "chapter_title": "Aliens!",
+  "title": "Catch",
+  "prompt_md": "## Exercise 13-5: Catch\n\nCreate a game that places a character that you can move left and\nright at the bottom of the screen. Make a ball appear at a random position at\nthe top of the screen and fall down the screen at a steady rate. If your charac-\nter \u201ccatches\u201d the ball by colliding with it, make the ball disappear. Make a new\nball each time your character catches the ball or whenever the ball disappears\noff the bottom of the screen.\nEnding the Game\nWhat\u2019s the fun and challenge in a game if you can\u2019t lose? If the player doesn\u2019t\nshoot down the fleet quickly enough, we\u2019ll have the aliens destroy the ship if\nthey hit it. At the same time, we\u2019ll limit the number of ships a player can use\nand we\u2019ll destroy the ship when an alien reaches the bottom of the screen.\nWe\u2019ll end the game when the player has used up all their ships.\nDetecting Alien-Ship Collisions\nWe\u2019ll start by checking for collisions between aliens and the ship so we can\nrespond appropriately when an alien hits it. We\u2019ll check for alien-ship colli-\nsions immediately after updating the position of each alien:\n game_ def update_aliens(ai_settings, ship, aliens):\n\nfunctions.py\n\n\"\"\"\n    Check if the fleet is at an edge,\n      and then update the postions of all aliens in the fleet.\n    \"\"\"\n    check_fleet_edges(ai_settings, aliens)\n    aliens.update()\n\n# Look for alien-ship collisions.\nu     if pygame.sprite.spritecollideany(ship, aliens):\nv         print(\"Ship hit!!!\")\n\nAliens!   285\nThe method spritecollideany() takes two arguments: a sprite and a\ngroup. The method looks for any member of the group that\u2019s collided with\nthe sprite and stops looping through the group as soon as it finds one mem -\nber that has collided with the sprite. Here, it loops through the group aliens\nand returns the first alien it finds that has collided with ship.\nIf no collisions occur, spritecollideany() returns None and the if block\nat u won\u2019t execute. If it finds an alien that\u2019s collided with the ship, it returns\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch13/ex_13_5.py"
+  },
+  "hints": [
+    "Implement the 'Catch' feature in your project files.",
+    "Reuse your game loop pattern \u2014 add sprites as Rect-based classes.",
+    "Group related sprites in a pygame.sprite.Group for batch updates."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 298
+}

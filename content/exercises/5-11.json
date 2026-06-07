@@ -1,0 +1,20 @@
+{
+  "id": "5-11",
+  "chapter_id": 5,
+  "chapter_title": "if Statements",
+  "title": "Ordinal Numbers",
+  "prompt_md": "## Exercise 5-11: Ordinal Numbers\n\nOrdinal numbers indicate their position in a list, such\nas 1st or 2nd . Most ordinal numbers end in th, except 1, 2, and 3 .\n\u2022\t Store the numbers 1 through 9 in a list .\n\u2022\t Loop through the list .\n\u2022\t Use an\nif-elif-else chain inside the loop to print the proper ordinal end -\ning for each number . Your output should read \"1st 2nd 3rd 4th 5th 6th\n7th 8th 9th\", and each result should be on a separate line  .\n\nstyling your if statements\nIn every example in this chapter, you\u2019ve seen good styling habits. The only\nrecommendation PEP 8 provides for styling conditional tests is to use a\nsingle space around comparison operators, such as\n==, >=, <=. For example:\nif age < 4:\nis better than:\nif age<4:\nSuch spacing does not affect the way Python interprets your code; it just\nmakes your code easier for you and others to read.",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch05/ex_5_11.py"
+  },
+  "hints": [
+    "Use if/elif to print 1st, 2nd, 3rd, etc.",
+    "Write one if/elif chain for a single case before expanding.",
+    "Test both True and False branches with different variable values."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 108
+}

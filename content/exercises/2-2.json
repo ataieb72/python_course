@@ -1,0 +1,20 @@
+{
+  "id": "2-2",
+  "chapter_id": 2,
+  "chapter_title": "Variables and Simple Data Types",
+  "title": "Simple Messages",
+  "prompt_md": "## Exercise 2-2: Simple Messages\n\nStore a message in a variable, and print that message .\nThen change the value of your variable to a new message, and print the new\nmessage .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch02/ex_2_2.py"
+  },
+  "hints": [
+    "Use two print() calls with different strings.",
+    "Start with a variable assignment, then use print() or a string method.",
+    "Match the exact string the exercise expects, including capitalization."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 52
+}

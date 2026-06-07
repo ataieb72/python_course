@@ -1,0 +1,20 @@
+{
+  "id": "2-11",
+  "chapter_id": 2,
+  "chapter_title": "Variables and Simple Data Types",
+  "title": "Zen of Python",
+  "prompt_md": "## Exercise 2-11: Zen of Python\n\nEnter import this into a Python terminal session and skim\nthrough the additional principles .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch02/ex_2_11.py"
+  },
+  "hints": [
+    "Type: import this",
+    "Start with a variable assignment, then use print() or a string method.",
+    "Match the exact string the exercise expects, including capitalization."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 52
+}

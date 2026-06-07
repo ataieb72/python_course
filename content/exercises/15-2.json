@@ -1,0 +1,20 @@
+{
+  "id": "15-2",
+  "chapter_id": 15,
+  "chapter_title": "Generating Data",
+  "title": "Colored Cubes",
+  "prompt_md": "## Exercise 15-2: Colored Cubes\n\nApply a colormap to your cubes plot  .\nr andom walks\nIn this section we\u2019ll use Python to generate data for a random walk and\nthen use matplotlib to create a visually appealing representation of the\ngenerated data. A random walk is a path that has no clear direction but is\n\ndetermined by a series of random decisions, each of which is left entirely to\nchance. You might imagine a random walk as the path an ant would take if\nit had lost its mind and took every step in a random direction.\nRandom walks have practical applications in nature, physics, biology,\nchemistry, and economics. For example, a pollen grain floating on a drop\nof water moves across the surface of the water because it is constantly being\npushed around by water molecules. Molecular motion in a water drop is\nrandom, so the path a pollen grain traces out on the surface is a random\nwalk. The code we\u2019re about to write models many real-world situations.\nCreating the RandomWalk() Class\nTo create a random walk, we\u2019ll create a RandomWalk class, which will make\nrandom decisions about which direction the walk should take. The class\nneeds three attributes: one variable to store the number of points in the\nwalk and two lists to store the x- and y-coordinate values of each point in\nthe walk.\nWe\u2019ll use only two methods for the\nRandomWalk class: the __init__()\nmethod and fill_walk(), which will calculate the points in the walk. Let\u2019s\nstart with __init__() as shown here:\n   random_   u from random import choice\n walk.py\nclass RandomWalk():\n    \"\"\"A class to generate random walks.\"\"\"\n\nv     def __init__(self, num_points=5000):\n        \"\"\"Initialize attributes of a walk.\"\"\"\n        self.num_points = num_points\n\n# All walks start at (0, 0).\nw         self.x_values = [0]\n        self.y_values = [0]\nTo make random decisions, we\u2019ll store possible choices in a list and\nuse choice() to decide which choice to use each time a decision is made u.\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch15/ex_15_2.py"
+  },
+  "hints": [
+    "Implement the 'Colored Cubes' feature in your project files.",
+    "Import matplotlib.pyplot as plt; plot a small dataset before scaling up.",
+    "Label axes and set an appropriate figure size for readability."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 354
+}

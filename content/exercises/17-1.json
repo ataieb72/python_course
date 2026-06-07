@@ -1,0 +1,20 @@
+{
+  "id": "17-1",
+  "chapter_id": 17,
+  "chapter_title": "Working with APIs",
+  "title": "Other Languages",
+  "prompt_md": "## Exercise 17-1: Other Languages\n\nModify the API call in python_repos.py so it generates\na chart showing the most popular projects in other languages  . Try languages\nsuch as JavaScript, Ruby, C, Java, Perl, Haskell, and Go .\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch17/ex_17_1.py"
+  },
+  "hints": [
+    "Implement the 'Other Languages' feature in your project files.",
+    "Use requests.get() and inspect response.status_code before parsing JSON.",
+    "Handle API errors gracefully with if response.status_code == 200."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 410
+}

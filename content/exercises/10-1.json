@@ -1,0 +1,20 @@
+{
+  "id": "10-1",
+  "chapter_id": 10,
+  "chapter_title": "Files and Exceptions",
+  "title": "Learning Python",
+  "prompt_md": "## Exercise 10-1: Learning Python\n\nOpen a blank file in your text editor and write a few\nlines summarizing what you\u2019ve learned about Python so far . Start each line\nwith the phrase In Python you can... . Save the file as learning_python.txt in the\nsame directory as your exercises from this chapter . Write a program that reads\nthe file and prints what you wrote three times . Print the contents once by read-\ning in the entire file, once by looping over the file object, and once by storing\nthe lines in a list and then working with them outside the\nwith block .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch10/ex_10_1.py"
+  },
+  "hints": [
+    "with open('pi_digits.txt') as f:\n    print(f.read())",
+    "Use with open(...) as f \u2014 read or write one line at a time first.",
+    "Use try/except FileNotFoundError when reading files that may be missing."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 222
+}

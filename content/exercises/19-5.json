@@ -1,0 +1,20 @@
+{
+  "id": "19-5",
+  "chapter_id": 19,
+  "chapter_title": "User Accounts",
+  "title": "Protected Blog",
+  "prompt_md": "## Exercise 19-5: Protected Blog\n\nIn your Blog project, make sure each blog post is con -\nnected to a particular user . Make sure all posts are publicly accessible but only\nregistered users can add posts and edit existing posts  . In the view that allows\nusers to edit their posts, make sure the user is editing their own post before pro-\ncessing the form .\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch19/ex_19_5.py"
+  },
+  "hints": [
+    "Follow the Django steps for 'Protected Blog' in your local project.",
+    "Extend the Django user flow \u2014 check login, logout, or @login_required.",
+    "Redirect unauthorized users to login; flash a message on success."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 460
+}

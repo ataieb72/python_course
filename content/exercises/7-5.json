@@ -1,0 +1,24 @@
+{
+  "id": "7-5",
+  "chapter_id": 7,
+  "chapter_title": "User Input and while Loops",
+  "title": "Movie Tickets",
+  "prompt_md": "## Exercise 7-5: Movie Tickets\n\nA movie theater charges different ticket prices depending on\na person\u2019s age . If a person is under the age of 3, the ticket is free; if they are\nbetween 3 and 12, the ticket is $10; and if they are over age 12, the ticket is\n$15 . Write a loop in which you ask users their age, and then tell them the cost\nof their movie ticket .\n(continued)",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch07/ex_7_5.py"
+  },
+  "hints": [
+    "age = int(input(\"Age (enter quit to stop): \"))",
+    "Wrap input() in a loop or condition; test with the sample inputs.",
+    "For while loops with input, include a quit/break condition."
+  ],
+  "requires_input": true,
+  "stdin_lines": [
+    "12",
+    "3",
+    "quit"
+  ],
+  "pdf_page": 150
+}

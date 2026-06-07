@@ -1,0 +1,20 @@
+{
+  "id": "9-4",
+  "chapter_id": 9,
+  "chapter_title": "Classes",
+  "title": "Number Served",
+  "prompt_md": "## Exercise 9-4: Number Served\n\nStart with your program from Exercise 9-1 (page 166) .\nAdd an attribute called number_served with a default value of 0 . Create an\ninstance called restaurant from this class . Print the number of customers the\nrestaurant has served, and then change this value and print it again  .\nAdd a method called set_number_served() that lets you set the number\nof customers that have been served  . Call this method with a new number and\nprint the value again .\nAdd a method called increment_number_served() that lets you increment\nthe number of customers who\u2019ve been served . Call this method with any num-\nber you like that could represent how many customers were served in, say, a\nday of business .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch09/ex_9_4.py"
+  },
+  "hints": [
+    "my_car = Car('subaru', 'outback', 2019)\nprint(my_car.odometer_reading)",
+    "Define the class with __init__, then create an instance and call its methods.",
+    "For inheritance exercises, call super().__init__() in the child class."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 194
+}

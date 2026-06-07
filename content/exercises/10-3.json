@@ -1,0 +1,22 @@
+{
+  "id": "10-3",
+  "chapter_id": 10,
+  "chapter_title": "Files and Exceptions",
+  "title": "Guest",
+  "prompt_md": "## Exercise 10-3: Guest\n\nWrite a program that prompts the user for their name . When they\nrespond, write their name to a file called guest.txt .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch10/ex_10_3.py"
+  },
+  "hints": [
+    "lines = open('learning_python.txt').readlines()",
+    "Use with open(...) as f \u2014 read or write one line at a time first.",
+    "Use try/except FileNotFoundError when reading files that may be missing."
+  ],
+  "requires_input": true,
+  "stdin_lines": [
+    "Ada"
+  ],
+  "pdf_page": 222
+}

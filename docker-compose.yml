@@ -1,0 +1,21 @@
+services:
+  app:
+    build: .
+    ports:
+      - "${HOST_PORT:-8080}:8080"
+    environment:
+      SERVE_STATIC: "true"
+      CORS_ORIGINS: "http://localhost:${HOST_PORT:-8080},http://127.0.0.1:${HOST_PORT:-8080}"
+      EXECUTION_TIMEOUT_SEC: "5"
+    volumes:
+      - app-data:/app/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+
+volumes:
+  app-data:

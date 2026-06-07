@@ -1,0 +1,33 @@
+{
+  "name": "agent-smith",
+  "description": "AI-powered multi-agent development methodology. 3 agents, 12 skills — define, plan, build, test, secure, deploy, audit. Like Agent Smith, they multiply.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Sami El Fekih",
+    "url": "https://github.com/saelfeki"
+  },
+  "homepage": "https://github.com/saelfeki/copilot-dev-workflow",
+  "repository": "https://github.com/saelfeki/copilot-dev-workflow",
+  "license": "MIT",
+  "keywords": [
+    "workflow",
+    "development",
+    "multi-agent",
+    "tdd",
+    "full-stack",
+    "devops",
+    "security",
+    "audit",
+    "documentation",
+    "backlog"
+  ],
+  "category": "development",
+  "tags": [
+    "methodology",
+    "ai-agents",
+    "project-management",
+    "code-quality"
+  ],
+  "agents": "agents/",
+  "skills": ["skills/"]
+}

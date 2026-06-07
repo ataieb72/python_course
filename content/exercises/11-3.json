@@ -1,0 +1,21 @@
+{
+  "id": "11-3",
+  "chapter_id": 11,
+  "chapter_title": "Testing Your Code",
+  "title": "Employee",
+  "prompt_md": "## Exercise 11-3: Employee\n\nWrite a class called Employee . The __init__() method should\ntake in a first name, a last name, and an annual salary, and store each of these\nas attributes . Write a method called give_raise() that adds $5000 to the\nannual salary by default but also accepts a different raise amount  .\nWrite a test case for Employee . Write two test methods, test_give_\ndefault_raise() and test_give_custom_raise() . Use the setUp() method so\nyou don\u2019t have to create a new employee instance in each test method . Run\nyour test case, and make sure both tests pass .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch11/ex_11_3.py",
+    "style": "unittest"
+  },
+  "hints": [
+    "class Employee:\n    def give_raise(self, amount=5000): ...",
+    "Import unittest, write one test method, then run unittest.main().",
+    "Use setUp() for shared test fixtures when the exercise asks for it."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 248
+}

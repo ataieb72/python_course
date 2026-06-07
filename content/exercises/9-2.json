@@ -1,0 +1,20 @@
+{
+  "id": "9-2",
+  "chapter_id": 9,
+  "chapter_title": "Classes",
+  "title": "Three Restaurants",
+  "prompt_md": "## Exercise 9-2: Three Restaurants\n\nStart with your class from Exercise 9-1 . Create three\ndifferent instances from the class, and call describe_restaurant() for each\ninstance .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch09/ex_9_2.py"
+  },
+  "hints": [
+    "restaurant = Restaurant('The Place', 'Italian')\nrestaurant.describe_restaurant()",
+    "Define the class with __init__, then create an instance and call its methods.",
+    "For inheritance exercises, call super().__init__() in the child class."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 194
+}

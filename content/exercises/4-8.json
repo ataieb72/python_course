@@ -1,0 +1,20 @@
+{
+  "id": "4-8",
+  "chapter_id": 4,
+  "chapter_title": "Working with Lists",
+  "title": "Cubes",
+  "prompt_md": "## Exercise 4-8: Cubes\n\nA number raised to the third power is called a cube . For example,\nthe cube of 2 is written as 2**3 in Python . Make a list of the first 10 cubes (that\nis, the cube of each integer from 1 through 10), and use a for loop to print out\nthe value of each cube .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch04/ex_4_8.py"
+  },
+  "hints": [
+    "cubes = [n**3 for n in range(1, 11)]",
+    "Use range() or slicing \u2014 print one item at a time to verify.",
+    "For large ranges, confirm the first and last values look correct."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 86
+}

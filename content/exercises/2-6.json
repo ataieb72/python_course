@@ -1,0 +1,20 @@
+{
+  "id": "2-6",
+  "chapter_id": 2,
+  "chapter_title": "Variables and Simple Data Types",
+  "title": "Famous Quote 2",
+  "prompt_md": "## Exercise 2-6: Famous Quote 2\n\nRepeat Exercise 2-5, but this time store the famous per-\nson\u2019s name in a variable called famous_person . Then compose your message\nand store it in a new variable called message . Print your message .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch02/ex_2_6.py"
+  },
+  "hints": [
+    "Use \\n or \\t inside your string to add line breaks or tabs.",
+    "Start with a variable assignment, then use print() or a string method.",
+    "Match the exact string the exercise expects, including capitalization."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 52
+}

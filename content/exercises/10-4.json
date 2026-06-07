@@ -1,0 +1,23 @@
+{
+  "id": "10-4",
+  "chapter_id": 10,
+  "chapter_title": "Files and Exceptions",
+  "title": "Guest Book",
+  "prompt_md": "## Exercise 10-4: Guest Book\n\nWrite a while loop that prompts users for their name  . When\nthey enter their name, print a greeting to the screen and add a line recording\ntheir visit in a file called guest_book.txt . Make sure each entry appears on a\nnew line in the file .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch10/ex_10_4.py"
+  },
+  "hints": [
+    "for line in lines:\n    print(line.replace('Python', 'C'))",
+    "Use with open(...) as f \u2014 read or write one line at a time first.",
+    "Use try/except FileNotFoundError when reading files that may be missing."
+  ],
+  "requires_input": true,
+  "stdin_lines": [
+    "Alice",
+    "quit"
+  ],
+  "pdf_page": 222
+}

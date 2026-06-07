@@ -1,0 +1,20 @@
+{
+  "id": "8-15",
+  "chapter_id": 8,
+  "chapter_title": "Functions",
+  "title": "Printing Models",
+  "prompt_md": "## Exercise 8-15: Printing Models\n\nPut the functions for the example print_models.py in a\nseparate file called printing_functions.py . Write an import statement at the top\nof print_models.py, and modify the file to use the imported functions  .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch08/ex_8_15.py"
+  },
+  "hints": [
+    "Use a list of dicts and a while loop to simulate 3D printing.",
+    "Define the function, call it once, and check the return value.",
+    "Use default parameter values where the exercise suggests them."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 166
+}

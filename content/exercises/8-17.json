@@ -1,0 +1,20 @@
+{
+  "id": "8-17",
+  "chapter_id": 8,
+  "chapter_title": "Functions",
+  "title": "Styling Functions",
+  "prompt_md": "## Exercise 8-17: Styling Functions\n\nChoose any three programs you wrote for this chapter,\nand make sure they follow the styling guidelines described in this section  .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch08/ex_8_17.py"
+  },
+  "hints": [
+    "Follow PEP 8 spacing inside function definitions.",
+    "Define the function, call it once, and check the return value.",
+    "Use default parameter values where the exercise suggests them."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 166
+}

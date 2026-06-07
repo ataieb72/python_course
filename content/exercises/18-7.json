@@ -1,0 +1,20 @@
+{
+  "id": "18-7",
+  "chapter_id": 18,
+  "chapter_title": "Getting Started with Django",
+  "title": "Template Documentation",
+  "prompt_md": "## Exercise 18-7: Template Documentation\n\nSkim the Django template documentation at\nhttps:/ /docs.djangoproject.com/en/1.8/ref/templates/ . You can refer back to it\nwhen you\u2019re working on your own projects .\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch18/ex_18_7.py"
+  },
+  "hints": [
+    "Follow the Django steps for 'Template Documentation' in your local project.",
+    "Work in your Django project: models.py, views.py, or urls.py as prompted.",
+    "Run manage.py migrate after model changes; test in the Django shell."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 430
+}

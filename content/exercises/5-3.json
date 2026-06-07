@@ -1,0 +1,20 @@
+{
+  "id": "5-3",
+  "chapter_id": 5,
+  "chapter_title": "if Statements",
+  "title": "Alien Colors #1",
+  "prompt_md": "## Exercise 5-3: Alien Colors #1\n\nImagine an alien was just shot down in a game . Create a\nvariable called alien_color and assign it a value of 'green', 'yellow', or 'red' .\n\u2022\t Write an if statement to test whether the alien\u2019s color is green . If it is, print\na message that the player just earned 5 points  .\n\u2022\t Write one version of this program that passes the if test and another that\nfails . (The version that fails will have no output .)",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch05/ex_5_3.py"
+  },
+  "hints": [
+    "if alien_color == 'green':\n    print('player earns 5 points')",
+    "Write one if/elif chain for a single case before expanding.",
+    "Test both True and False branches with different variable values."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 108
+}

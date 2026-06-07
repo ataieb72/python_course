@@ -1,0 +1,20 @@
+{
+  "id": "13-3",
+  "chapter_id": 13,
+  "chapter_title": "Aliens!",
+  "title": "Raindrops",
+  "prompt_md": "## Exercise 13-3: Raindrops\n\nFind an image of a raindrop and create a grid of raindrops.\nMake the raindrops fall toward the bottom of the screen until they disappear.\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch13/ex_13_3.py"
+  },
+  "hints": [
+    "Implement the 'Raindrops' feature in your project files.",
+    "Reuse your game loop pattern \u2014 add sprites as Rect-based classes.",
+    "Group related sprites in a pygame.sprite.Group for batch updates."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 298
+}

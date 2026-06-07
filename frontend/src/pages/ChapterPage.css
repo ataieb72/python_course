@@ -1,0 +1,75 @@
+.chapter-page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: var(--space-6) var(--space-4) var(--space-8);
+}
+
+.chapter-page--loading,
+.chapter-page--error {
+  padding: var(--space-8);
+  text-align: center;
+  color: var(--color-text-muted);
+}
+
+.chapter-page__header h1 {
+  margin: 0 0 var(--space-6);
+  font-size: var(--text-2xl);
+  line-height: 1.2;
+}
+
+.chapter-page__banner {
+  margin-bottom: var(--space-6);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-lg);
+  background: #fff7ed;
+  border: 1px solid #fdba74;
+  color: #9a3412;
+  font-size: var(--text-sm);
+}
+
+.chapter-page__section {
+  margin-bottom: var(--space-8);
+}
+
+.chapter-page__section h2 {
+  margin: 0 0 var(--space-3);
+  font-size: var(--text-xl);
+}
+
+.chapter-page__prose {
+  line-height: 1.7;
+  color: var(--color-text);
+}
+
+.chapter-page__exercises h2 {
+  margin: 0 0 var(--space-4);
+  font-size: var(--text-xl);
+}
+
+.chapter-page__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.chapter-page__chip {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--space-2) var(--space-3);
+  border-radius: 999px;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-size: var(--text-sm);
+  text-decoration: none;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.chapter-page__chip:hover {
+  border-color: var(--color-primary);
+  background: var(--color-surface-alt);
+}
+
+.chapter-page__cta {
+  margin-top: var(--space-6);
+}

@@ -1,0 +1,20 @@
+{
+  "id": "19-1",
+  "chapter_id": 19,
+  "chapter_title": "User Accounts",
+  "title": "Blog",
+  "prompt_md": "## Exercise 19-1: Blog\n\nStart a new Django project called Blog  . Create an app called blogs\nin the project, with a model called BlogPost . The model should have fields like\ntitle, text, and date_added . Create a superuser for the project, and use the\nadmin site to make a couple of short posts . Make a home page that shows all\nposts in chronological order .\nCreate a form for making new posts and another for editing existing posts  .\nFill in your forms to make sure they work .\n\nUser Accounts    439\nsetting up user accounts\nIn this section we\u2019ll set up a user registration and authorization system to\nallow people to register an account and log in and out. We\u2019ll create a new\napp to contain all the functionality related to working with users. We\u2019ll also\nmodify the\nTopic model slightly so every topic belongs to a certain user.\nThe users App\nWe\u2019ll start by creating a new app called users, using the startapp command:\n(ll_env)learning_log$ python manage.py startapp users\n(ll_env)learning_log$ ls\nu db.sqlite3  learning_log  learning_logs  ll_env  manage.py  users\n(ll_env)learning_log$ ls users\nv admin.py __init__.py migrations models.py tests.py views.py\nThis command makes a new directory called users  u with a structure\nidentical to the learning_logs app v.\nadding users to settings.py\nWe need to add our new app to INSTALLED_APPS in settings.py, like so:\n settings.py --snip--\nINSTALLED_APPS = (\n    --snip--\n    # My apps\n    'learning_logs',\n    'users',\n)\n--snip--\nNow Django will include the users app in the overall project.\nIncluding the U r Ls from users\nNext, we need to modify the root urls.py  so it includes the URLs we\u2019ll write\nfor the users app:\n urls.py from django.conf.urls import include, url\nfrom django.contrib import admin\nurlpatterns = [\n    url(r'^admin/', include(admin.site.urls)),\n    url(r'^users/', include('users.urls', namespace='users')),\n    url(r'', include('learning_logs.urls', namespace='learning_logs')),\n]\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch19/ex_19_1.py"
+  },
+  "hints": [
+    "Follow the Django steps for 'Blog' in your local project.",
+    "Extend the Django user flow \u2014 check login, logout, or @login_required.",
+    "Redirect unauthorized users to login; flash a message on success."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 460
+}

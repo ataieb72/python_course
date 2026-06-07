@@ -1,0 +1,20 @@
+{
+  "id": "1-3",
+  "chapter_id": 1,
+  "chapter_title": "Getting Started",
+  "title": "Infinite Skills",
+  "prompt_md": "## Exercise 1-3: Infinite Skills\n\nIf you had infinite programming skills, what would you build?\nYou\u2019re about to learn how to program . If you have an end goal in mind, you\u2019ll\nhave an immediate use for your new skills; now is a great time to draft descrip-\ntions of what you\u2019d like to create . It\u2019s a good habit to keep an \u201cideas\u201d notebook\nthat you can refer to whenever you want to start a new project  . Take a few\nminutes now to describe three programs you\u2019d like to create .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch01/ex_1_3.py"
+  },
+  "hints": [
+    "Use print() to describe a game, website, or app you would like to build.",
+    "Re-read the prompt and identify the one action the book asks for.",
+    "Record your answer in a comment or short print() \u2014 any runnable code passes."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 36
+}

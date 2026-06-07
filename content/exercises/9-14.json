@@ -1,0 +1,20 @@
+{
+  "id": "9-14",
+  "chapter_id": 9,
+  "chapter_title": "Classes",
+  "title": "Dice",
+  "prompt_md": "## Exercise 9-14: Dice\n\nThe module random contains functions that generate random num -\nbers in a variety of ways . The function randint() returns an integer in the\nrange you provide . The following code returns a number between 1 and 6:\nfrom random import randint\nx = randint(1, 6)\nMake a class Die with one attribute called sides, which has a default\nvalue of 6 . Write a method called roll_die() that prints a random number\nbetween 1 and the number of sides the die has  . Make a 6-sided die and roll\nit 10 times .\nMake a 10-sided die and a 20-sided die . Roll each die 10 times .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch09/ex_9_14.py"
+  },
+  "hints": [
+    "Store classes in modules and import only what you need.",
+    "Define the class with __init__, then create an instance and call its methods.",
+    "For inheritance exercises, call super().__init__() in the child class."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 194
+}

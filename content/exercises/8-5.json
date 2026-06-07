@@ -1,0 +1,20 @@
+{
+  "id": "8-5",
+  "chapter_id": 8,
+  "chapter_title": "Functions",
+  "title": "Cities",
+  "prompt_md": "## Exercise 8-5: Cities\n\nWrite a function called describe_city() that accepts the name of\na city and its country . The function should print a simple sentence, such as\nReykjavik is in Iceland . Give the parameter for the country a default value .\nCall your function for three different cities, at least one of which is not in the\ndefault country .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch08/ex_8_5.py"
+  },
+  "hints": [
+    "def describe_city(city, country='Iceland'):\n    print(f'{city} is in {country}.')",
+    "Define the function, call it once, and check the return value.",
+    "Use default parameter values where the exercise suggests them."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 166
+}

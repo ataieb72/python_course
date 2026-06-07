@@ -1,0 +1,20 @@
+{
+  "id": "13-6",
+  "chapter_id": 13,
+  "chapter_title": "Aliens!",
+  "title": "Game Over",
+  "prompt_md": "## Exercise 13-6: Game Over\n\nUsing your code from Exercise 13-5 (page 284), keep track\nof the number of times the player misses the ball. When they\u2019ve missed the ball\nthree times, end the game.\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch13/ex_13_6.py"
+  },
+  "hints": [
+    "Implement the 'Game Over' feature in your project files.",
+    "Reuse your game loop pattern \u2014 add sprites as Rect-based classes.",
+    "Group related sprites in a pygame.sprite.Group for batch updates."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 298
+}

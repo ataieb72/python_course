@@ -1,0 +1,20 @@
+{
+  "id": "19-4",
+  "chapter_id": 19,
+  "chapter_title": "User Accounts",
+  "title": "Protecting new_entry",
+  "prompt_md": "## Exercise 19-4: Protecting new_entry\n\nA user can add a new entry to another user\u2019s\nlearning log by entering a URL with the ID of a topic belonging to another\nuser . Prevent this attack by checking that the current user owns the entry\u2019s topic\nbefore saving the new entry .\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch19/ex_19_4.py"
+  },
+  "hints": [
+    "Follow the Django steps for 'Protecting new_entry' in your local project.",
+    "Extend the Django user flow \u2014 check login, logout, or @login_required.",
+    "Redirect unauthorized users to login; flash a message on success."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 460
+}

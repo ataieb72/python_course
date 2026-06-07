@@ -1,0 +1,20 @@
+{
+  "id": "3-5",
+  "chapter_id": 3,
+  "chapter_title": "Introducing Lists",
+  "title": "Changing Guest List",
+  "prompt_md": "## Exercise 3-5: Changing Guest List\n\nYou just heard that one of your guests can\u2019t make the\ndinner, so you need to send out a new set of invitations . You\u2019ll have to think of\nsomeone else to invite .\n\u2022\t Start with your program from Exercise 3-4  . Add a print statement at the\nend of your program stating the name of the guest who can\u2019t make it .\n\u2022\t Modify your list, replacing the name of the guest who can\u2019t make it with\nthe name of the new person you are inviting .\n\u2022\t Print a second set of invitation messages, one for each person who is still\nin your list .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch03/ex_3_5.py"
+  },
+  "hints": [
+    "Change one guest, then append() a new guest and print invitations.",
+    "Build a small list first, then loop or index into it.",
+    "Use descriptive list names and print each element on its own line."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 70
+}

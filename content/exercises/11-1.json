@@ -1,0 +1,21 @@
+{
+  "id": "11-1",
+  "chapter_id": 11,
+  "chapter_title": "Testing Your Code",
+  "title": "City, Country",
+  "prompt_md": "## Exercise 11-1: City, Country\n\nWrite a function that accepts two parameters: a city name\nand a country name . The function should return a single string of the form\nCity, Country, such as Santiago, Chile . Store the function in a module called\ncity_functions.py .\nCreate a file called test_cities.py that tests the function you just wrote\n(remember that you need to import unittest and the function you want to test) .\nWrite a method called test_city_country() to verify that calling your function\nwith values such as 'santiago' and 'chile' results in the correct string . Run\ntest_cities.py, and make sure test_city_country() passes .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch11/ex_11_1.py",
+    "style": "unittest"
+  },
+  "hints": [
+    "def city_country(city, country):\n    return f'{city.title()}, {country.title()}'",
+    "Import unittest, write one test method, then run unittest.main().",
+    "Use setUp() for shared test fixtures when the exercise asks for it."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 248
+}

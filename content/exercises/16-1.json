@@ -1,0 +1,20 @@
+{
+  "id": "16-1",
+  "chapter_id": 16,
+  "chapter_title": "Downloading Data",
+  "title": "San Francisco",
+  "prompt_md": "## Exercise 16-1: San Francisco\n\nAre temperatures in San Francisco more like temperatures\nin Sitka or temperatures in Death Valley? Generate a high-low temperature\nplot for San Francisco and make a comparison . (You can download weather\ndata for almost any location from http://www.wunderground.com/history/ .\nEnter a location and date range, scroll to the bottom of the page, and find a\nlink labeled Comma-Delimited File  . Right-click this link, and save the data as a\nCSV file .)\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch16/ex_16_1.py"
+  },
+  "hints": [
+    "Implement the 'San Francisco' feature in your project files.",
+    "Open the file with csv or json, read one record, then process the full file.",
+    "Print a summary line after processing \u2014 count rows or show a sample."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 382
+}

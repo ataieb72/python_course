@@ -1,0 +1,23 @@
+{
+  "id": "10-5",
+  "chapter_id": 10,
+  "chapter_title": "Files and Exceptions",
+  "title": "Programming Poll",
+  "prompt_md": "## Exercise 10-5: Programming Poll\n\nWrite a while loop that asks people why they like\nprogramming . Each time someone enters a reason, add their reason to a file\nthat stores all the responses .\n\nexceptions\nPython uses special objects called exceptions  to manage errors that arise dur -\ning a program\u2019s execution. Whenever an error occurs that makes Python\nunsure what to do next, it creates an exception object. If you write code\nthat handles the exception, the program will continue running. If you don\u2019t\nhandle the exception, the program will halt and show a traceback , which\nincludes a report of the exception that was raised.",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch10/ex_10_5.py"
+  },
+  "hints": [
+    "with open('pi_million_digits.txt') as f:\n    contents = f.read()",
+    "Use with open(...) as f \u2014 read or write one line at a time first.",
+    "Use try/except FileNotFoundError when reading files that may be missing."
+  ],
+  "requires_input": true,
+  "stdin_lines": [
+    "I love Python",
+    "quit"
+  ],
+  "pdf_page": 222
+}

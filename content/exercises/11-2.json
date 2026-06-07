@@ -1,0 +1,21 @@
+{
+  "id": "11-2",
+  "chapter_id": 11,
+  "chapter_title": "Testing Your Code",
+  "title": "Population",
+  "prompt_md": "## Exercise 11-2: Population\n\nModify your function so it requires a third parameter,\npopulation . It should now return a single string of the form City, Country \u2013\npopulation xxx, such as Santiago, Chile \u2013 population 5000000 . Run\ntest_cities.py  again . Make sure test_city_country()  fails this time  .\nModify the function so the population parameter is optional . Run\ntest_cities.py again, and make sure test_city_country() passes again .\nWrite a second test called test_city_country_population() that veri-\nfies you can call your function with the values 'santiago', 'chile', and\n'population=5000000' . Run test_cities.py again, and make sure this new test\npasses .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch11/ex_11_2.py",
+    "style": "unittest"
+  },
+  "hints": [
+    "Add optional population parameter with default None.",
+    "Import unittest, write one test method, then run unittest.main().",
+    "Use setUp() for shared test fixtures when the exercise asks for it."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 248
+}

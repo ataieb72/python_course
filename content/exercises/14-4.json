@@ -1,0 +1,20 @@
+{
+  "id": "14-4",
+  "chapter_id": 14,
+  "chapter_title": "Scoring",
+  "title": "All-Time High Score",
+  "prompt_md": "## Exercise 14-4: All-Time High Score\n\nThe high score is reset every time a player closes\nand restarts Alien Invasion . Fix this by writing the high score to a file before\ncalling sys.exit() and reading the high score in when initializing its value in\nGameStats .\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch14/ex_14_4.py"
+  },
+  "hints": [
+    "Implement the 'All-Time High Score' feature in your project files.",
+    "Find the scoring logic in the game loop and update a score variable.",
+    "Store high score in settings and reset score when starting a new game."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 324
+}

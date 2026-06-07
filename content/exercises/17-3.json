@@ -1,0 +1,20 @@
+{
+  "id": "17-3",
+  "chapter_id": 17,
+  "chapter_title": "Working with APIs",
+  "title": "Testing python_repos.py",
+  "prompt_md": "## Exercise 17-3: Testing python_repos.py\n\nIn python_repos.py , we printed the value\nof status_code to make sure the API call was successful  . Write a program\ncalled test_python_repos.py , which uses unittest to assert that the value\nof status_code is 200 . Figure out some other assertions you can make\u2014for\nexample, that the number of items returned is expected and that the total\nnumber of repositories is greater than a certain amount  .\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch17/ex_17_3.py"
+  },
+  "hints": [
+    "Implement the 'Testing python_repos.py' feature in your project files.",
+    "Use requests.get() and inspect response.status_code before parsing JSON.",
+    "Handle API errors gracefully with if response.status_code == 200."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 410
+}

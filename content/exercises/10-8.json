@@ -1,0 +1,20 @@
+{
+  "id": "10-8",
+  "chapter_id": 10,
+  "chapter_title": "Files and Exceptions",
+  "title": "Cats and Dogs",
+  "prompt_md": "## Exercise 10-8: Cats and Dogs\n\nMake two files, cats.txt and dogs.txt . Store at least three\nnames of cats in the first file and three names of dogs in the second file  . Write\na program that tries to read these files and print the contents of the file to the\nscreen . Wrap your code in a\ntry-except block to catch the FileNotFound error,\nand print a friendly message if a file is missing . Move one of the files to a dif-\nferent location on your system, and make sure the code in the except block\nexecutes properly .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch10/ex_10_8.py"
+  },
+  "hints": [
+    "try:\n    open('missing.txt')\nexcept FileNotFoundError:\n    print('File not found.')",
+    "Use with open(...) as f \u2014 read or write one line at a time first.",
+    "Use try/except FileNotFoundError when reading files that may be missing."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 222
+}

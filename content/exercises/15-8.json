@@ -1,0 +1,20 @@
+{
+  "id": "15-8",
+  "chapter_id": 15,
+  "chapter_title": "Generating Data",
+  "title": "Three Dice",
+  "prompt_md": "## Exercise 15-8: Three Dice\n\nIf you roll three D6 dice, the smallest number you can roll is 3\nand the largest number is 18 . Create a visualization that shows what happens\nwhen you roll three D6 dice .\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch15/ex_15_8.py"
+  },
+  "hints": [
+    "Implement the 'Three Dice' feature in your project files.",
+    "Import matplotlib.pyplot as plt; plot a small dataset before scaling up.",
+    "Label axes and set an appropriate figure size for readability."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 354
+}

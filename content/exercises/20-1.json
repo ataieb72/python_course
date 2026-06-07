@@ -1,0 +1,20 @@
+{
+  "id": "20-1",
+  "chapter_id": 20,
+  "chapter_title": "Styling and Deploying an App",
+  "title": "Other Forms",
+  "prompt_md": "## Exercise 20-1: Other Forms\n\nWe\u2019ve applied Bootstrap\u2019s styles to the login and add_topic\npages . Make similar changes to the rest of the form-based pages: new_entry\nand edit_entry, and register .\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch20/ex_20_1.py"
+  },
+  "hints": [
+    "Follow the Django steps for 'Other Forms' in your local project.",
+    "Adjust templates or static files; verify the page in your local runserver.",
+    "Use {% extends %} and {% block %} to keep templates DRY."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 488
+}

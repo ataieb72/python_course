@@ -1,0 +1,23 @@
+{
+  "id": "10-6",
+  "chapter_id": 10,
+  "chapter_title": "Files and Exceptions",
+  "title": "Addition",
+  "prompt_md": "## Exercise 10-6: Addition\n\nOne common problem when prompting for numerical input\noccurs when people provide text instead of numbers  . When you try to convert\nthe input to an int, you\u2019ll get a TypeError . Write a program that prompts for\ntwo numbers . Add them together and print the result . Catch the TypeError if\neither input value is not a number, and print a friendly error message  . Test your\nprogram by entering two numbers and then by entering some text instead of a\nnumber .\n(continued)",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch10/ex_10_6.py"
+  },
+  "hints": [
+    "try:\n    print(5/0)\nexcept ZeroDivisionError:\n    print('Cannot divide by zero')",
+    "Use with open(...) as f \u2014 read or write one line at a time first.",
+    "Use try/except FileNotFoundError when reading files that may be missing."
+  ],
+  "requires_input": true,
+  "stdin_lines": [
+    "5",
+    "3"
+  ],
+  "pdf_page": 222
+}

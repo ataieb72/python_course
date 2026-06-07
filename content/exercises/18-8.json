@@ -1,0 +1,20 @@
+{
+  "id": "18-8",
+  "chapter_id": 18,
+  "chapter_title": "Getting Started with Django",
+  "title": "Pizzeria Pages",
+  "prompt_md": "## Exercise 18-8: Pizzeria Pages\n\nAdd a page to the Pizzeria project from Exercise 18-6\n(page 416) that shows the names of available pizzas . Then link each pizza\nname to a page displaying the pizza\u2019s toppings . Make sure you use template\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch18/ex_18_8.py"
+  },
+  "hints": [
+    "Follow the Django steps for 'Pizzeria Pages' in your local project.",
+    "Work in your Django project: models.py, views.py, or urls.py as prompted.",
+    "Run manage.py migrate after model changes; test in the Django shell."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 430
+}

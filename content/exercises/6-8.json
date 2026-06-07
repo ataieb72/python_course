@@ -1,0 +1,20 @@
+{
+  "id": "6-8",
+  "chapter_id": 6,
+  "chapter_title": "Dictionaries",
+  "title": "Pets",
+  "prompt_md": "## Exercise 6-8: Pets\n\nMake several dictionaries, where the name of each dictionary is the\nname of a pet . In each dictionary, include the kind of animal and the owner\u2019s\nname . Store these dictionaries in a list called pets . Next, loop through your list\nand as you do print everything you know about each pet  .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch06/ex_6_8.py"
+  },
+  "hints": [
+    "pets = {'dog': 'willie', 'cat': 'whiskers'}",
+    "Create the dictionary, then loop with .items() to print pairs.",
+    "Use f-strings when printing dictionary items for readable output."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 128
+}

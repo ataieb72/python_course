@@ -1,0 +1,20 @@
+{
+  "id": "20-4",
+  "chapter_id": 20,
+  "chapter_title": "Styling and Deploying an App",
+  "title": "More 404s",
+  "prompt_md": "## Exercise 20-4: More 404s\n\nThe get_object_or_404() function should also be used in the\nnew_entry() and edit_entry() views . Make this change, test it by entering a\nURL like http://localhost:8000/new_entry/99999/, and check that you see a\n404 error .\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch20/ex_20_4.py"
+  },
+  "hints": [
+    "Follow the Django steps for 'More 404s' in your local project.",
+    "Adjust templates or static files; verify the page in your local runserver.",
+    "Use {% extends %} and {% block %} to keep templates DRY."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 488
+}

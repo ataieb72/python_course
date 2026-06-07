@@ -1,0 +1,20 @@
+{
+  "id": "15-10",
+  "chapter_id": 15,
+  "chapter_title": "Generating Data",
+  "title": "Practicing with Both Libraries",
+  "prompt_md": "## Exercise 15-10: Practicing with Both Libraries\n\nTry using matplotlib to make a die-rolling\nvisualization, and use Pygal to make the visualization for a random walk  .\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch15/ex_15_10.py"
+  },
+  "hints": [
+    "Implement the 'Practicing with Both Libraries' feature in your project files.",
+    "Import matplotlib.pyplot as plt; plot a small dataset before scaling up.",
+    "Label axes and set an appropriate figure size for readability."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 354
+}

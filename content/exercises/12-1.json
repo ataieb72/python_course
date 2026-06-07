@@ -1,0 +1,20 @@
+{
+  "id": "12-1",
+  "chapter_id": 12,
+  "chapter_title": "A Ship That Fires Bullets",
+  "title": "Blue Sky",
+  "prompt_md": "## Exercise 12-1: Blue Sky\n\nMake a Pygame window with a blue background .\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch12/ex_12_1.py"
+  },
+  "hints": [
+    "Implement the 'Blue Sky' feature in your project files.",
+    "Import pygame, create a display surface, and run a basic game loop.",
+    "Set screen dimensions in settings or constants; call pygame.display.flip() each frame."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 268
+}

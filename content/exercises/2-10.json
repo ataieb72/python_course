@@ -1,0 +1,20 @@
+{
+  "id": "2-10",
+  "chapter_id": 2,
+  "chapter_title": "Variables and Simple Data Types",
+  "title": "Adding Comments",
+  "prompt_md": "## Exercise 2-10: Adding Comments\n\nChoose two of the programs you\u2019ve written, and\nadd at least one comment to each . If you don\u2019t have anything specific to write\nbecause your programs are too simple at this point, just add your name and\nthe current date at the top of each program file  . Then write one sentence\ndescribing what the program does .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch02/ex_2_10.py"
+  },
+  "hints": [
+    "# This program greets the user\nprint(\"Hello!\")",
+    "Start with a variable assignment, then use print() or a string method.",
+    "Match the exact string the exercise expects, including capitalization."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 52
+}

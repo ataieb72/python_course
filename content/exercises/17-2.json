@@ -1,0 +1,20 @@
+{
+  "id": "17-2",
+  "chapter_id": 17,
+  "chapter_title": "Working with APIs",
+  "title": "Active Discussions",
+  "prompt_md": "## Exercise 17-2: Active Discussions\n\nUsing the data from hn_submissions.py, make a bar\nchart showing the most active discussions currently happening on Hacker\nNews . The height of each bar should correspond to the number of comments\neach submission has . The label for each bar should include the submission\u2019s title,\nand each bar should act as a link to the discussion page for that submission  .\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch17/ex_17_2.py"
+  },
+  "hints": [
+    "Implement the 'Active Discussions' feature in your project files.",
+    "Use requests.get() and inspect response.status_code before parsing JSON.",
+    "Handle API errors gracefully with if response.status_code == 200."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 410
+}

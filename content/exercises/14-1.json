@@ -1,0 +1,20 @@
+{
+  "id": "14-1",
+  "chapter_id": 14,
+  "chapter_title": "Scoring",
+  "title": "Press P to Play",
+  "prompt_md": "## Exercise 14-1: Press P to Play\n\nBecause Alien Invasion uses keyboard input to control the\nship, it\u2019s best to start the game with a keypress . Add code that lets the player\npress P to start . It may help to move some code from check_play_button() to a\nstart_game() function that can be called from both check_play_button() and\ncheck_keydown_events() .\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch14/ex_14_1.py"
+  },
+  "hints": [
+    "Implement the 'Press P to Play' feature in your project files.",
+    "Find the scoring logic in the game loop and update a score variable.",
+    "Store high score in settings and reset score when starting a new game."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 324
+}

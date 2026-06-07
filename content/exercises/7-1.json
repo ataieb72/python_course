@@ -1,0 +1,22 @@
+{
+  "id": "7-1",
+  "chapter_id": 7,
+  "chapter_title": "User Input and while Loops",
+  "title": "Rental Car",
+  "prompt_md": "## Exercise 7-1: Rental Car\n\nWrite a program that asks the user what kind of rental car they\nwould like . Print a message about that car, such as \u201cLet me see if I can find you\na Subaru .\u201d",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch07/ex_7_1.py"
+  },
+  "hints": [
+    "car = input(\"What car? \")\nprint(f\"Let me find you a {car}.\")",
+    "Wrap input() in a loop or condition; test with the sample inputs.",
+    "For while loops with input, include a quit/break condition."
+  ],
+  "requires_input": true,
+  "stdin_lines": [
+    "Subaru"
+  ],
+  "pdf_page": 150
+}

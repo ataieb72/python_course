@@ -1,0 +1,20 @@
+{
+  "id": "5-1",
+  "chapter_id": 5,
+  "chapter_title": "if Statements",
+  "title": "Conditional Tests",
+  "prompt_md": "## Exercise 5-1: Conditional Tests\n\nWrite a series of conditional tests . Print a statement\ndescribing each test and your prediction for the results of each test  . Your code\nshould look something like this:\ncar = 'subaru'\nprint(\"Is car == 'subaru'? I predict True.\")\nprint(car == 'subaru')\nprint(\"\\nIs car == 'audi'? I predict False.\")\nprint(car == 'audi')\n\u2022\t Look closely at your results, and make sure you understand why each line\nevaluates to True or False .\n\u2022\t Create at least 10 tests . Have at least 5 tests evaluate to True and another\n5 tests evaluate to False .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch05/ex_5_1.py"
+  },
+  "hints": [
+    "print(car == 'subaru') and print(car == 'audi') to compare values.",
+    "Write one if/elif chain for a single case before expanding.",
+    "Test both True and False branches with different variable values."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 108
+}

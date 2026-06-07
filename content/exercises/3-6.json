@@ -1,0 +1,20 @@
+{
+  "id": "3-6",
+  "chapter_id": 3,
+  "chapter_title": "Introducing Lists",
+  "title": "More Guests",
+  "prompt_md": "## Exercise 3-6: More Guests\n\nYou just found a bigger dinner table, so now more space is\navailable . Think of three more guests to invite to dinner .\n\u2022\t Start with your program from Exercise 3-4 or Exercise 3-5  . Add a\nprint\nstatement to the end of your program informing people that you found a\nbigger dinner table .\n\u2022\t Use\ninsert() to add one new guest to the beginning of your list .\n\u2022\t Use insert() to add one new guest to the middle of your list .\n\u2022\t Use append() to add one new guest to the end of your list .\n\u2022\t Print a new set of invitation messages, one for each person in your list  .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch03/ex_3_6.py"
+  },
+  "hints": [
+    "Use insert() twice and append() once, then print each guest.",
+    "Build a small list first, then loop or index into it.",
+    "Use descriptive list names and print each element on its own line."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 70
+}

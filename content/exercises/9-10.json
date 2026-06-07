@@ -1,0 +1,20 @@
+{
+  "id": "9-10",
+  "chapter_id": 9,
+  "chapter_title": "Classes",
+  "title": "Imported Restaurant",
+  "prompt_md": "## Exercise 9-10: Imported Restaurant\n\nUsing your latest Restaurant class, store it in a mod-\nule . Make a separate file that imports Restaurant . Make a Restaurant instance,\nand call one of Restaurant\u2019s methods to show that the import statement is work-\ning properly .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch09/ex_9_10.py"
+  },
+  "hints": [
+    "from restaurant import Restaurant",
+    "Define the class with __init__, then create an instance and call its methods.",
+    "For inheritance exercises, call super().__init__() in the child class."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 194
+}

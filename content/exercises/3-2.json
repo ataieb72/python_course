@@ -1,0 +1,20 @@
+{
+  "id": "3-2",
+  "chapter_id": 3,
+  "chapter_title": "Introducing Lists",
+  "title": "Greetings",
+  "prompt_md": "## Exercise 3-2: Greetings\n\nStart with the list you used in Exercise 3-1, but instead of just\nprinting each person\u2019s name, print a message to them . The text of each mes-\nsage should be the same, but each message should be personalized with the\nperson\u2019s name .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch03/ex_3_2.py"
+  },
+  "hints": [
+    "for name in names:\n    print(f'Hello, {name}!')",
+    "Build a small list first, then loop or index into it.",
+    "Use descriptive list names and print each element on its own line."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 70
+}

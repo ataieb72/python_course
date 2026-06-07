@@ -1,0 +1,20 @@
+{
+  "id": "6-11",
+  "chapter_id": 6,
+  "chapter_title": "Dictionaries",
+  "title": "Cities",
+  "prompt_md": "## Exercise 6-11: Cities\n\nMake a dictionary called cities . Use the names of three cities as\nkeys in your dictionary . Create a dictionary of information about each city and\ninclude the country that the city is in, its approximate population, and one fact\nabout that city . The keys for each city\u2019s dictionary should be something like\ncountry, population, and fact . Print the name of each city and all of the infor-\nmation you have stored about it .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch06/ex_6_11.py"
+  },
+  "hints": [
+    "cities = {'country': ['city1', 'city2']}",
+    "Create the dictionary, then loop with .items() to print pairs.",
+    "Use f-strings when printing dictionary items for readable output."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 128
+}

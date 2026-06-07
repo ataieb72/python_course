@@ -1,0 +1,20 @@
+{
+  "id": "16-6",
+  "chapter_id": 16,
+  "chapter_title": "Downloading Data",
+  "title": "Gross Domestic Product",
+  "prompt_md": "## Exercise 16-6: Gross Domestic Product\n\nThe Open Knowledge Foundation maintains a\ndata set containing the gross domestic product (GDP) for each country in the\nworld, which you can find at http://data.okfn.org/data/core/gdp/ . Download\nthe JSON version of this data set, and plot the GDP of each country in the\nworld for the most recent year in the data set  .\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch16/ex_16_6.py"
+  },
+  "hints": [
+    "Implement the 'Gross Domestic Product' feature in your project files.",
+    "Open the file with csv or json, read one record, then process the full file.",
+    "Print a summary line after processing \u2014 count rows or show a sample."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 382
+}

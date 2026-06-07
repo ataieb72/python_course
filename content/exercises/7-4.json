@@ -1,0 +1,24 @@
+{
+  "id": "7-4",
+  "chapter_id": 7,
+  "chapter_title": "User Input and while Loops",
+  "title": "Pizza Toppings",
+  "prompt_md": "## Exercise 7-4: Pizza Toppings\n\nWrite a loop that prompts the user to enter a series of\npizza toppings until they enter a 'quit' value . As they enter each topping,\nprint a message saying you\u2019ll add that topping to their pizza .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch07/ex_7_4.py"
+  },
+  "hints": [
+    "topping = input(\"Topping (quit to end): \")\nwhile topping != \"quit\": ...",
+    "Wrap input() in a loop or condition; test with the sample inputs.",
+    "For while loops with input, include a quit/break condition."
+  ],
+  "requires_input": true,
+  "stdin_lines": [
+    "pepperoni",
+    "mushrooms",
+    "quit"
+  ],
+  "pdf_page": 150
+}

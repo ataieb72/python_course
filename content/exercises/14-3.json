@@ -1,0 +1,20 @@
+{
+  "id": "14-3",
+  "chapter_id": 14,
+  "chapter_title": "Scoring",
+  "title": "Challenging Target Practice",
+  "prompt_md": "## Exercise 14-3: Challenging Target Practice\n\nStart with your work from Exercise 14-2\n(page 298) . Make the target move faster as the game progresses, and restart\nat the original speed when the player clicks Play  .\nscoring\nLet\u2019s implement a scoring system to track the game\u2019s score in real time, as\nwell as to display the high score, level, and the number of ships remaining.\nThe score is a game statistic, so we\u2019ll add a\nscore attribute to GameStats:\n game_stats.py class GameStats():\n    --snip--\n    def reset_stats(self):\n        \"\"\"Initialize statistics that can change during the game.\"\"\"\n        self.ships_left = self.ai_settings.ship_limit\n        self.score = 0\nTo reset the score each time a new game starts, we initialize score in\nreset_stats() rather than __init__().\nDisplaying the Score\nTo display the score on the screen, we first create a new class, Scoreboard. For\nnow this class will just display the current score, but we\u2019ll use it to report\nthe high score, level, and number of ships remaining as well. Here\u2019s the first\npart of the class; save it as scoreboard.py :\n scoreboard.py import pygame.font\nclass Scoreboard():\n    \"\"\"A class to report scoring information.\"\"\"\nu     def __init__(self, ai_settings, screen, stats):\n        \"\"\"Initialize scorekeeping attributes.\"\"\"\n        self.screen = screen\n\nself.screen_rect = screen.get_rect()\n        self.ai_settings = ai_settings\n        self.stats = stats\n\n# Font settings for scoring information.\nv         self.text_color = (30, 30, 30)\nw         self.font = pygame.font.SysFont(None, 48)\n        # Prepare the initial score image.\nx         self.prep_score()\nBecause Scoreboard writes text to the screen, we begin by importing the\npygame.font module. Next, we give __init__() the parameters ai_settings,\nscreen, and stats so it can report the values we\u2019re tracking u. Then, we set a\ntext color v and instantiate a font object w.\nTo turn the text to be displayed into an image, we call prep_score() x,\nwhich we define here:\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch14/ex_14_3.py"
+  },
+  "hints": [
+    "Implement the 'Challenging Target Practice' feature in your project files.",
+    "Find the scoring logic in the game loop and update a score variable.",
+    "Store high score in settings and reset score when starting a new game."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 324
+}

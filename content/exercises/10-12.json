@@ -1,0 +1,22 @@
+{
+  "id": "10-12",
+  "chapter_id": 10,
+  "chapter_title": "Files and Exceptions",
+  "title": "Favorite Number Remembered",
+  "prompt_md": "## Exercise 10-12: Favorite Number Remembered\n\nCombine the two programs from\nExercise 10-11 into one file . If the number is already stored, report the favorite\nnumber to the user . If not, prompt for the user\u2019s favorite number and store it in a\nfile . Run the program twice to see that it works .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch10/ex_10_12.py"
+  },
+  "hints": [
+    "try:\n    with open('username.json') as f: username = json.load(f)\nexcept FileNotFoundError: ...",
+    "Use with open(...) as f \u2014 read or write one line at a time first.",
+    "Use try/except FileNotFoundError when reading files that may be missing."
+  ],
+  "requires_input": true,
+  "stdin_lines": [
+    "7"
+  ],
+  "pdf_page": 222
+}

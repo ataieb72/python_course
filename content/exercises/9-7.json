@@ -1,0 +1,20 @@
+{
+  "id": "9-7",
+  "chapter_id": 9,
+  "chapter_title": "Classes",
+  "title": "Admin",
+  "prompt_md": "## Exercise 9-7: Admin\n\nAn administrator is a special kind of user . Write a class called\nAdmin that inherits from the User class you wrote in Exercise 9-3 (page 166)\nor Exercise 9-5 (page 171) . Add an attribute, privileges, that stores a list\nof strings like \"can add post\", \"can delete post\" , \"can ban user\", and so on .\nWrite a method called show_privileges() that lists the administrator\u2019s set of\nprivileges . Create an instance of Admin, and call your method .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch09/ex_9_7.py"
+  },
+  "hints": [
+    "class Admin(User):\n    def __init__(self, ...):\n        super().__init__(...)",
+    "Define the class with __init__, then create an instance and call its methods.",
+    "For inheritance exercises, call super().__init__() in the child class."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 194
+}

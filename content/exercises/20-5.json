@@ -1,0 +1,20 @@
+{
+  "id": "20-5",
+  "chapter_id": 20,
+  "chapter_title": "Styling and Deploying an App",
+  "title": "Extended Learning Log",
+  "prompt_md": "## Exercise 20-5: Extended Learning Log\n\nAdd one feature to Learning Log, and push\nthe change to your live deployment  . Try a simple change, such as writing\nmore about the project on the home page  . Then try adding a more advanced\nfeature, such as giving users the option of making a topic public  . This would\nrequire an attribute called public as part of the Topic model (this should be set\nto False by default) and a form element on the new_topic page that allows the\nuser to change a topic from private to public  . You\u2019d then need to migrate the\nproject and revise views.py so any topic that\u2019s public is visible to unauthen-\nticated users as well . Remember to migrate the live database after you\u2019ve\npushed your changes to Heroku .\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch20/ex_20_5.py"
+  },
+  "hints": [
+    "Follow the Django steps for 'Extended Learning Log' in your local project.",
+    "Adjust templates or static files; verify the page in your local runserver.",
+    "Use {% extends %} and {% block %} to keep templates DRY."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 488
+}

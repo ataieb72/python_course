@@ -1,0 +1,20 @@
+{
+  "id": "5-12",
+  "chapter_id": 5,
+  "chapter_title": "if Statements",
+  "title": "Styling if statements",
+  "prompt_md": "## Exercise 5-12: Styling if statements\n\nReview the programs you wrote in this chapter, and\nmake sure you styled your conditional tests appropriately  .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch05/ex_5_12.py"
+  },
+  "hints": [
+    "Write readable spacing: if age >= 18: (not if age>=18:)",
+    "Write one if/elif chain for a single case before expanding.",
+    "Test both True and False branches with different variable values."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 108
+}

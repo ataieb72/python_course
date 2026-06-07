@@ -1,0 +1,20 @@
+{
+  "id": "3-1",
+  "chapter_id": 3,
+  "chapter_title": "Introducing Lists",
+  "title": "Names",
+  "prompt_md": "## Exercise 3-1: Names\n\nStore the names of a few of your friends in a list called names . Print\neach person\u2019s name by accessing each element in the list, one at a time .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch03/ex_3_1.py"
+  },
+  "hints": [
+    "names = ['Ada', 'Bob']; print(names[0]); print(names[1])",
+    "Build a small list first, then loop or index into it.",
+    "Use descriptive list names and print each element on its own line."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 70
+}

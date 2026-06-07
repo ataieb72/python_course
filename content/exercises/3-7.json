@@ -1,0 +1,20 @@
+{
+  "id": "3-7",
+  "chapter_id": 3,
+  "chapter_title": "Introducing Lists",
+  "title": "Shrinking Guest List",
+  "prompt_md": "## Exercise 3-7: Shrinking Guest List\n\nYou just found out that your new dinner table won\u2019t\narrive in time for the dinner, and you have space for only two guests  .\n\u2022\t Start with your program from Exercise 3-6  . Add a new line that prints a\nmessage saying that you can invite only two people for dinner  .\n\u2022\t Use pop() to remove guests from your list one at a time until only two\nnames remain in your list . Each time you pop a name from your list, print\na message to that person letting them know you\u2019re sorry you can\u2019t invite\nthem to dinner .\n\u2022\t Print a message to each of the two people still on your list, letting them\nknow they\u2019re still invited .\n\u2022\t Use\ndel to remove the last two names from your list, so you have an empty\nlist . Print your list to make sure you actually have an empty list at the end\nof your program .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch03/ex_3_7.py"
+  },
+  "hints": [
+    "Use pop() in a loop, then del to clear the last two names.",
+    "Build a small list first, then loop or index into it.",
+    "Use descriptive list names and print each element on its own line."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 70
+}

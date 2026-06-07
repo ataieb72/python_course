@@ -1,0 +1,20 @@
+{
+  "id": "18-3",
+  "chapter_id": 18,
+  "chapter_title": "Getting Started with Django",
+  "title": "The Django API",
+  "prompt_md": "## Exercise 18-3: The Django API\n\nWhen you write code to access the data in your project,\nyou\u2019re writing a query . Skim through the documentation for querying your data\nat https:/ /docs.djangoproject.com/en/1.8/topics/db/queries/ . Much of what\nyou see will look new to you, but it will be quite useful as you start to work on\nyour own projects .\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch18/ex_18_3.py"
+  },
+  "hints": [
+    "Follow the Django steps for 'The Django API' in your local project.",
+    "Work in your Django project: models.py, views.py, or urls.py as prompted.",
+    "Run manage.py migrate after model changes; test in the Django shell."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 430
+}

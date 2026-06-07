@@ -1,0 +1,20 @@
+{
+  "id": "5-5",
+  "chapter_id": 5,
+  "chapter_title": "if Statements",
+  "title": "Alien Colors #3",
+  "prompt_md": "## Exercise 5-5: Alien Colors #3\n\nTurn your if-else chain from Exercise 5-4 into an if-elif-\nelse chain .\n\u2022\t If the alien is green, print a message that the player earned 5 points  .\n\u2022\t If the alien is yellow, print a message that the player earned 10 points .\n\u2022\t If the alien is red, print a message that the player earned 15 points  .\n\u2022\t Write three versions of this program, making sure each message is printed\nfor the appropriate color alien .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch05/ex_5_5.py"
+  },
+  "hints": [
+    "Use if/elif/else for green, yellow, and red aliens.",
+    "Write one if/elif chain for a single case before expanding.",
+    "Test both True and False branches with different variable values."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 108
+}

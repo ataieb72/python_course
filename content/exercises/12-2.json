@@ -1,0 +1,20 @@
+{
+  "id": "12-2",
+  "chapter_id": 12,
+  "chapter_title": "A Ship That Fires Bullets",
+  "title": "Game Character",
+  "prompt_md": "## Exercise 12-2: Game Character\n\nFind a bitmap image of a game character you like or\nconvert an image to a bitmap . Make a class that draws the character at the\ncenter of the screen and match the background color of the image to the back -\nground color of the screen, or vice versa .\nPiloting the ship\nLet\u2019s give the player the ability to move the ship right and left. To do this,\nwe\u2019ll write code that responds when the player presses the right or left\narrow key. We\u2019ll focus on movement to the right first, and then we\u2019ll apply\nthe same principles to control movement to the left. As you do this, you\u2019ll\nlearn how to control the movement of images on the screen.\nResponding to a Keypress\nWhenever the player presses a key, that keypress is registered in Pygame as\nan event. Each event is picked up by the\npygame.event.get() method, so we\nneed to specify in our check_events() function what kind of events to check\nfor. Each keypress is registered as a KEYDOWN event.\nWhen a KEYDOWN event is detected, we need to check whether the key\nthat was pressed is one that triggers a certain event. For example, if the\n\nright arrow key is pressed, we increase the ship\u2019s rect.centerx value to\nmove the ship to the right:\n game_ def check_events(ship):\n functions.py     \"\"\"Respond to keypresses and mouse events.\"\"\"\n    for event in pygame.event.get():\n        if event.type == pygame.QUIT:\n            sys.exit()\nu         elif event.type == pygame.KEYDOWN:\nv             if event.key == pygame.K_RIGHT:\n                # Move the ship to the right.\nw                 ship.rect.centerx += 1\nWe give the check_events() function a ship parameter, because the ship\nneeds to move to the right when the right arrow key is pressed. Inside\ncheck_events()  we add an elif block to the event loop to respond when\nPygame detects a KEYDOWN event u. We check if the key pressed is the right\narrow key (pygame.K_RIGHT ) by reading the event.key attribute v. If the\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch12/ex_12_2.py"
+  },
+  "hints": [
+    "Implement the 'Game Character' feature in your project files.",
+    "Import pygame, create a display surface, and run a basic game loop.",
+    "Set screen dimensions in settings or constants; call pygame.display.flip() each frame."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 268
+}

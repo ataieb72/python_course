@@ -1,0 +1,20 @@
+{
+  "id": "8-11",
+  "chapter_id": 8,
+  "chapter_title": "Functions",
+  "title": "Unchanged Magicians",
+  "prompt_md": "## Exercise 8-11: Unchanged Magicians\n\nStart with your work from Exercise 8-10 . Call the\nfunction make_great() with a copy of the list of magicians\u2019 names . Because the\noriginal list will be unchanged, return the new list and store it in a separate list  .\nCall show_magicians() with each list to show that you have one list of the origi -\nnal names and one list with the Great added to each magician\u2019s name .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch08/ex_8_11.py"
+  },
+  "hints": [
+    "great_magicians = make_great(magicians[:])  # use a copy",
+    "Define the function, call it once, and check the return value.",
+    "Use default parameter values where the exercise suggests them."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 166
+}

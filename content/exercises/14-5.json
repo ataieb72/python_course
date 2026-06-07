@@ -1,0 +1,20 @@
+{
+  "id": "14-5",
+  "chapter_id": 14,
+  "chapter_title": "Scoring",
+  "title": "Refactoring",
+  "prompt_md": "## Exercise 14-5: Refactoring\n\nLook for functions and methods that are doing more\nthan one task, and refactor them to keep your code organized and efficient .\nFor example, move some of the code in check_bullet_alien_collisions(),\nwhich starts a new level when the fleet of aliens has been destroyed,\nto a function called start_new_level()  . Also, move the four separate\nmethod calls in the __init__() method in Scoreboard to a method called\nprep_images() to shorten __init__() . The prep_images() method could also\nhelp check_play_button()  or start_game() if you\u2019ve already refactored\ncheck_play_button() .\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch14/ex_14_5.py"
+  },
+  "hints": [
+    "Implement the 'Refactoring' feature in your project files.",
+    "Find the scoring logic in the game loop and update a score variable.",
+    "Store high score in settings and reset score when starting a new game."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 324
+}

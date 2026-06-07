@@ -1,0 +1,20 @@
+{
+  "id": "4-7",
+  "chapter_id": 4,
+  "chapter_title": "Working with Lists",
+  "title": "Threes",
+  "prompt_md": "## Exercise 4-7: Threes\n\nMake a list of the multiples of 3 from 3 to 30 . Use a for loop to\nprint the numbers in your list .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch04/ex_4_7.py"
+  },
+  "hints": [
+    "for n in range(3, 31, 3):\n    print(n)",
+    "Use range() or slicing \u2014 print one item at a time to verify.",
+    "For large ranges, confirm the first and last values look correct."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 86
+}

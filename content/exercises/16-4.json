@@ -1,0 +1,20 @@
+{
+  "id": "16-4",
+  "chapter_id": 16,
+  "chapter_title": "Downloading Data",
+  "title": "Explore",
+  "prompt_md": "## Exercise 16-4: Explore\n\nGenerate a few more visualizations that examine any other\nweather aspect you\u2019re interested in for any locations you\u2019re curious about .\nmapping global d ata sets: json f ormat\nIn this section, you\u2019ll download location-based country data in the JSON\nformat and work with it using the json module. Using Pygal\u2019s beginner-\nfriendly mapping tool for country-based data, you\u2019ll create visualizations\nof this data that explore global patterns concerning the world\u2019s population\ndistribution over different countries.\nDownloading World Population Data\nCopy the file population_data.json , which contains population data from\n1960 through 2010 for most of the world\u2019s countries, to the folder where\nyou\u2019re storing this chapter\u2019s programs. This data comes from one of the\nmany data sets that the Open Knowledge Foundation ( http://data.okfn.org/)\nmakes freely available.\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch16/ex_16_4.py"
+  },
+  "hints": [
+    "Implement the 'Explore' feature in your project files.",
+    "Open the file with csv or json, read one record, then process the full file.",
+    "Print a summary line after processing \u2014 count rows or show a sample."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 382
+}

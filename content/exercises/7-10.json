@@ -1,0 +1,23 @@
+{
+  "id": "7-10",
+  "chapter_id": 7,
+  "chapter_title": "User Input and while Loops",
+  "title": "Dream Vacation",
+  "prompt_md": "## Exercise 7-10: Dream Vacation\n\nWrite a program that polls users about their dream\nvacation . Write a prompt similar to If you could visit one place in the world,\nwhere would you go? Include a block of code that prints the results of the poll  .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch07/ex_7_10.py"
+  },
+  "hints": [
+    "place = input(\"Dream vacation? \")\nwhile place != \"quit\": ...",
+    "Wrap input() in a loop or condition; test with the sample inputs.",
+    "For while loops with input, include a quit/break condition."
+  ],
+  "requires_input": true,
+  "stdin_lines": [
+    "Hawaii",
+    "quit"
+  ],
+  "pdf_page": 150
+}

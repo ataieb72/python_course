@@ -1,0 +1,20 @@
+{
+  "id": "9-9",
+  "chapter_id": 9,
+  "chapter_title": "Classes",
+  "title": "Battery Upgrade",
+  "prompt_md": "## Exercise 9-9: Battery Upgrade\n\nUse the final version of electric_car.py from this section .\nAdd a method to the Battery class called upgrade_battery() . This method\nshould check the battery size and set the capacity to 85 if it isn\u2019t already .\nMake an electric car with a default battery size, call get_range() once, and\nthen call get_range() a second time after upgrading the battery  . You should\nsee an increase in the car\u2019s range .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch09/ex_9_9.py"
+  },
+  "hints": [
+    "from user import User\nfrom privileges import Admin",
+    "Define the class with __init__, then create an instance and call its methods.",
+    "For inheritance exercises, call super().__init__() in the child class."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 194
+}

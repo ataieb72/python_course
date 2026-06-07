@@ -1,0 +1,20 @@
+{
+  "id": "12-4",
+  "chapter_id": 12,
+  "chapter_title": "A Ship That Fires Bullets",
+  "title": "Keys",
+  "prompt_md": "## Exercise 12-4: Keys\n\nMake a Pygame file that creates an empty screen  . In the event\nloop, print the event.key attribute whenever a pygame.KEYDOWN event is detected .\nRun the program and press various keys to see how Pygame responds  .\nshooting Bullets\nNow let\u2019s add the ability to shoot bullets. We\u2019ll write code that fires a bullet\n(a small rectangle) when the player presses the spacebar. Bullets will then\ntravel straight up the screen until they disappear off the top of the screen.\nAdding the Bullet Settings\nFirst, update settings.py to include the values we\u2019ll need for a new Bullet\nclass, at the end of the __init__() method:\n settings.py     def __init__(self):\n        --snip--\n        # Bullet settings\n        self.bullet_speed_factor = 1\n        self.bullet_width = 3\n        self.bullet_height = 15\n        self.bullet_color = 60, 60, 60\nThese settings create dark gray bullets with a width of 3 pixels and a\nheight of 15 pixels. The bullets will travel slightly slower than the ship.\n\nCreating the Bullet Class\nNow create a bullet.py file to store our Bullet class. Here\u2019s the first part of\nbullet.py:\n bullet.py import pygame\nfrom pygame.sprite import Sprite\nclass Bullet(Sprite):\n    \"\"\"A class to manage bullets fired from the ship\"\"\"\n    def __init__(self, ai_settings, screen, ship):\n        \"\"\"Create a bullet object at the ship's current position.\"\"\"\n        super(Bullet, self).__init__()\n        self.screen = screen\n        # Create a bullet rect at (0, 0) and then set correct position.\nu         self.rect = pygame.Rect(0, 0, ai_settings.bullet_width,\n            ai_settings.bullet_height)\nv         self.rect.centerx = ship.rect.centerx\nw         self.rect.top = ship.rect.top\n\n# Store the bullet's position as a decimal value.\nx         self.y = float(self.rect.y)\ny         self.color = ai_settings.bullet_color\n        self.speed_factor = ai_settings.bullet_speed_factor\nThe Bullet class inherits from Sprite, which we import from the\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch12/ex_12_4.py"
+  },
+  "hints": [
+    "Implement the 'Keys' feature in your project files.",
+    "Import pygame, create a display surface, and run a basic game loop.",
+    "Set screen dimensions in settings or constants; call pygame.display.flip() each frame."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 268
+}

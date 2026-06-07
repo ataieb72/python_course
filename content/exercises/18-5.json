@@ -1,0 +1,20 @@
+{
+  "id": "18-5",
+  "chapter_id": 18,
+  "chapter_title": "Getting Started with Django",
+  "title": "Meal Planner",
+  "prompt_md": "## Exercise 18-5: Meal Planner\n\nConsider an app that helps people plan their meals\nthroughout the week . Make a new folder called meal_planner, and start a new\nDjango project inside this folder  . Then make a new app called meal_plans .\nMake a simple home page for this project .\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch18/ex_18_5.py"
+  },
+  "hints": [
+    "Follow the Django steps for 'Meal Planner' in your local project.",
+    "Work in your Django project: models.py, views.py, or urls.py as prompted.",
+    "Run manage.py migrate after model changes; test in the Django shell."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 430
+}

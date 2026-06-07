@@ -1,0 +1,20 @@
+{
+  "id": "2-9",
+  "chapter_id": 2,
+  "chapter_title": "Variables and Simple Data Types",
+  "title": "Favorite Number",
+  "prompt_md": "## Exercise 2-9: Favorite Number\n\nStore your favorite number in a variable . Then, using\nthat variable, create a message that reveals your favorite number  . Print that\nmessage .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch02/ex_2_9.py"
+  },
+  "hints": [
+    "number = 7\nprint(f\"My favorite number is {number}.\")",
+    "Start with a variable assignment, then use print() or a string method.",
+    "Match the exact string the exercise expects, including capitalization."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 52
+}

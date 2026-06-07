@@ -1,0 +1,20 @@
+{
+  "id": "10-9",
+  "chapter_id": 10,
+  "chapter_title": "Files and Exceptions",
+  "title": "Silent Cats and Dogs",
+  "prompt_md": "## Exercise 10-9: Silent Cats and Dogs\n\nModify your except block in Exercise 10-8 to fail\nsilently if either file is missing .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch10/ex_10_9.py"
+  },
+  "hints": [
+    "def count_words(path):\n    try: ... except FileNotFoundError: pass",
+    "Use with open(...) as f \u2014 read or write one line at a time first.",
+    "Use try/except FileNotFoundError when reading files that may be missing."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 222
+}

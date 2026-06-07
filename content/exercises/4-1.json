@@ -1,0 +1,20 @@
+{
+  "id": "4-1",
+  "chapter_id": 4,
+  "chapter_title": "Working with Lists",
+  "title": "Pizzas",
+  "prompt_md": "## Exercise 4-1: Pizzas\n\nThink of at least three kinds of your favorite pizza . Store these\npizza names in a list, and then use a for loop to print the name of each pizza .\n\u2022\t Modify your for loop to print a sentence using the name of the pizza\ninstead of printing just the name of the pizza . For each pizza you should\nhave one line of output containing a simple statement like I like pepperoni\npizza .\n\u2022\t Add a line at the end of your program, outside the for loop, that states\nhow much you like pizza . The output should consist of three or more lines\nabout the kinds of pizza you like and then an additional sentence, such as\nI really love pizza!",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch04/ex_4_1.py"
+  },
+  "hints": [
+    "for pizza in pizzas:\n    print(f'I like {pizza} pizza.')",
+    "Use range() or slicing \u2014 print one item at a time to verify.",
+    "For large ranges, confirm the first and last values look correct."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 86
+}

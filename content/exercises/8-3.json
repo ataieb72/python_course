@@ -1,0 +1,20 @@
+{
+  "id": "8-3",
+  "chapter_id": 8,
+  "chapter_title": "Functions",
+  "title": "T-Shirt",
+  "prompt_md": "## Exercise 8-3: T-Shirt\n\nWrite a function called make_shirt() that accepts a size and the\ntext of a message that should be printed on the shirt  . The function should print\na sentence summarizing the size of the shirt and the message printed on it  .\nCall the function once using positional arguments to make a shirt  . Call the\nfunction a second time using keyword arguments  .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch08/ex_8_3.py"
+  },
+  "hints": [
+    "def make_shirt(size, message):\n    print(size, message)",
+    "Define the function, call it once, and check the return value.",
+    "Use default parameter values where the exercise suggests them."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 166
+}

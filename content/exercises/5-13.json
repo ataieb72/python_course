@@ -1,0 +1,20 @@
+{
+  "id": "5-13",
+  "chapter_id": 5,
+  "chapter_title": "if Statements",
+  "title": "Your Ideas",
+  "prompt_md": "## Exercise 5-13: Your Ideas\n\nAt this point, you\u2019re a more capable programmer than you\nwere when you started this book . Now that you have a better sense of how\nreal-world situations are modeled in programs, you might be thinking of some\nproblems you could solve with your own programs . Record any new ideas you\nhave about problems you might want to solve as your programming skills con -\ntinue to improve . Consider games you might want to write, data sets you might\nwant to explore, and web applications you\u2019d like to create .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch05/ex_5_13.py"
+  },
+  "hints": [
+    "Use comments or print() to record project ideas.",
+    "Write one if/elif chain for a single case before expanding.",
+    "Test both True and False branches with different variable values."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 108
+}

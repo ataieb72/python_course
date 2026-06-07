@@ -1,0 +1,20 @@
+{
+  "id": "4-14",
+  "chapter_id": 4,
+  "chapter_title": "Working with Lists",
+  "title": "PEP 8",
+  "prompt_md": "## Exercise 4-14: PEP 8\n\nLook through the original PEP 8 style guide at https:/ /python.org/\ndev/peps/pep- 0008/ . You won\u2019t use much of it now, but it might be interesting\nto skim through it .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch04/ex_4_14.py"
+  },
+  "hints": [
+    "Add a comment describing one PEP 8 guideline you follow.",
+    "Use range() or slicing \u2014 print one item at a time to verify.",
+    "For large ranges, confirm the first and last values look correct."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 86
+}

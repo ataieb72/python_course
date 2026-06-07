@@ -1,0 +1,20 @@
+{
+  "id": "8-16",
+  "chapter_id": 8,
+  "chapter_title": "Functions",
+  "title": "Imports",
+  "prompt_md": "## Exercise 8-16: Imports\n\nUsing a program you wrote that has one function in it, store that\nfunction in a separate file . Import the function into your main program file, and\ncall the function using each of these approaches:\nimport module_name\nfrom module_name import function_name\nfrom module_name import function_name as fn\nimport module_name as mn\nfrom module_name import *",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch08/ex_8_16.py"
+  },
+  "hints": [
+    "import pizza\npizza.make_pizza(16, 'pepperoni')",
+    "Define the function, call it once, and check the return value.",
+    "Use default parameter values where the exercise suggests them."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 166
+}

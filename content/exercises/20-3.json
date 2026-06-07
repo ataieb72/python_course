@@ -1,0 +1,20 @@
+{
+  "id": "20-3",
+  "chapter_id": 20,
+  "chapter_title": "Styling and Deploying an App",
+  "title": "Live Blog",
+  "prompt_md": "## Exercise 20-3: Live Blog\n\nDeploy the Blog project you\u2019ve been working on to Heroku .\nMake sure you set DEBUG to False and change the ALLOWED_HOSTS setting, so\nyour deployment is reasonably secure .\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch20/ex_20_3.py"
+  },
+  "hints": [
+    "Follow the Django steps for 'Live Blog' in your local project.",
+    "Adjust templates or static files; verify the page in your local runserver.",
+    "Use {% extends %} and {% block %} to keep templates DRY."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 488
+}

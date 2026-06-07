@@ -1,0 +1,20 @@
+{
+  "id": "9-15",
+  "chapter_id": 9,
+  "chapter_title": "Classes",
+  "title": "Python Module of the Week",
+  "prompt_md": "## Exercise 9-15: Python Module of the Week\n\nOne excellent resource for exploring the\nPython standard library is a site called Python Module of the Week  . Go to\nhttp://pymotw.com/ and look at the table of contents  . Find a module that\nlooks interesting to you and read about it, or explore the documentation of\nthe collections and random modules .\nstyling Classes\nA few styling issues related to classes are worth clarifying, especially as your\nprograms become more complicated.\nClass names should be written in CamelCaps . To do this, capitalize the\nfirst letter of each word in the name, and don\u2019t use underscores. Instance\nand module names should be written in lowercase with underscores between\nwords.\nEvery class should have a docstring immediately following the class defi -\nnition. The docstring should be a brief description of what the class does,\nand you should follow the same formatting conventions you used for writing\ndocstrings in functions. Each module should also have a docstring describ -\ning what the classes in a module can be used for.\nYou can use blank lines to organize code, but don\u2019t use them exces-\nsively. Within a class you can use one blank line between methods, and\nwithin a module you can use two blank lines to separate classes.\nIf you need to import a module from the standard library and a module\nthat you wrote, place the import statement for the standard library module\n\nfirst. Then add a blank line and the import statement for the module you\nwrote. In programs with multiple import statements, this convention makes\nit easier to see where the different modules used in the program come from.",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch09/ex_9_15.py"
+  },
+  "hints": [
+    "Review import styles: import module, from module import Class.",
+    "Define the class with __init__, then create an instance and call its methods.",
+    "For inheritance exercises, call super().__init__() in the child class."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 194
+}

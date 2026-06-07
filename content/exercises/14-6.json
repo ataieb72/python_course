@@ -1,0 +1,20 @@
+{
+  "id": "14-6",
+  "chapter_id": 14,
+  "chapter_title": "Scoring",
+  "title": "Expanding Alien Invasion",
+  "prompt_md": "## Exercise 14-6: Expanding Alien Invasion\n\nThink of a way to expand Alien Invasion . For\nexample, you could program the aliens to shoot bullets down at the ship or\nadd shields for your ship to hide behind, which can be destroyed by bullets\nfrom either side . Or use something like the\npygame.mixer module to add sound\neffects like explosions and shooting sounds  .\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch14/ex_14_6.py"
+  },
+  "hints": [
+    "Implement the 'Expanding Alien Invasion' feature in your project files.",
+    "Find the scoring logic in the game loop and update a score variable.",
+    "Store high score in settings and reset score when starting a new game."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 324
+}

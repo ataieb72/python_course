@@ -1,0 +1,20 @@
+{
+  "id": "16-7",
+  "chapter_id": 16,
+  "chapter_title": "Downloading Data",
+  "title": "Choose Your Own Data",
+  "prompt_md": "## Exercise 16-7: Choose Your Own Data\n\nThe World Bank maintains many data sets that\nare broken down for information on each country worldwide  . Go to h t t p://\ndata.worldbank.org/indicator/ and find a data set that looks interesting . Click\nthe data set, click the Download Data link, and choose CSV . You\u2019ll receive three\nCSV files, two of which are labeled Metadata ; use the third CSV file  . Write\na program that generates a dictionary with Pygal\u2019s two-letter country codes\nas its keys and your chosen data from the file as its values . Plot the data on a\nWorldmap and style the map as you like .\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch16/ex_16_7.py"
+  },
+  "hints": [
+    "Implement the 'Choose Your Own Data' feature in your project files.",
+    "Open the file with csv or json, read one record, then process the full file.",
+    "Print a summary line after processing \u2014 count rows or show a sample."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 382
+}

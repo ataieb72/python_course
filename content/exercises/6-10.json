@@ -1,0 +1,20 @@
+{
+  "id": "6-10",
+  "chapter_id": 6,
+  "chapter_title": "Dictionaries",
+  "title": "Favorite Numbers",
+  "prompt_md": "## Exercise 6-10: Favorite Numbers\n\nModify your program from Exercise 6-2 (page 102) so\neach person can have more than one favorite number  . Then print each person\u2019s\nname along with their favorite numbers .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch06/ex_6_10.py"
+  },
+  "hints": [
+    "Use items() to loop through names and favorite numbers.",
+    "Create the dictionary, then loop with .items() to print pairs.",
+    "Use f-strings when printing dictionary items for readable output."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 128
+}

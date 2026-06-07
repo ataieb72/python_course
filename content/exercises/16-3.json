@@ -1,0 +1,20 @@
+{
+  "id": "16-3",
+  "chapter_id": 16,
+  "chapter_title": "Downloading Data",
+  "title": "Rainfall",
+  "prompt_md": "## Exercise 16-3: Rainfall\n\nChoose any location you\u2019re interested in, and make a visualiza-\ntion that plots its rainfall . Start by focusing on one month\u2019s data, and then once\nyour code is working, run it for a full year\u2019s data .\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch16/ex_16_3.py"
+  },
+  "hints": [
+    "Implement the 'Rainfall' feature in your project files.",
+    "Open the file with csv or json, read one record, then process the full file.",
+    "Print a summary line after processing \u2014 count rows or show a sample."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 382
+}

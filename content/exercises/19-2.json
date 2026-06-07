@@ -1,0 +1,20 @@
+{
+  "id": "19-2",
+  "chapter_id": 19,
+  "chapter_title": "User Accounts",
+  "title": "Blog Accounts",
+  "prompt_md": "## Exercise 19-2: Blog Accounts\n\nAdd a user authentication and registration system to the\nBlog project you started in Exercise 19-1 (page 438) . Make sure logged-in\nusers see their username somewhere on the screen and unregistered users see\na link to the registration page .\nallowing users to o wn their data\nUsers should be able to enter data exclusive to them, so we\u2019ll create a sys -\ntem to figure out which data belongs to which user, and then we\u2019ll restrict\naccess to certain pages so users can work with only their own data.\nIn this section, we\u2019ll modify the Topic model so every topic belongs to a\nspecific user. This will also take care of entries, because every entry belongs\nto a specific topic. We\u2019ll start by restricting access to certain pages.\n\nUser Accounts    447\nRestricting Access with @login_required\nDjango makes it easy to restrict access to certain pages to logged-in users\nthrough the @login_required decorator. A decorator is a directive placed just\nbefore a function definition that Python applies to the function before it\nruns to alter how the function code behaves. Let\u2019s look at an example.\nr estricting a ccess to the topics Page\nEach topic will be owned by a user, so only registered users should be able\nto request the topics page. Add the following code to learning_logs/views.py :\n views.py --snip--\nfrom django.core.urlresolvers import reverse\nfrom django.contrib.auth.decorators import login_required\nfrom .models import Topic, Entry\n--snip--\n@login_required\ndef topics(request):\n    \"\"\"Show all topics.\"\"\"\n    --snip--\nWe first import the login_required() function. We apply login_required()\nas a decorator to the topics() view function by prepending login_required\nwith the @ symbol so Python knows to run the code in login_required()\nbefore the code in topics().\nThe code in login_required() checks to see if a user is logged in, and\nDjango will run the code in topics() only if they are. If the user is not\nlogged in, they\u2019re redirected to the login page.\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch19/ex_19_2.py"
+  },
+  "hints": [
+    "Follow the Django steps for 'Blog Accounts' in your local project.",
+    "Extend the Django user flow \u2014 check login, logout, or @login_required.",
+    "Redirect unauthorized users to login; flash a message on success."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 460
+}

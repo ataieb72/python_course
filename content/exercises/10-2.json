@@ -1,0 +1,20 @@
+{
+  "id": "10-2",
+  "chapter_id": 10,
+  "chapter_title": "Files and Exceptions",
+  "title": "Learning C",
+  "prompt_md": "## Exercise 10-2: Learning C\n\nYou can use the replace() method to replace any word in a\nstring with a different word . Here\u2019s a quick example showing how to replace\n'dog' with 'cat' in a sentence:\n>>> message = \"I really like dogs.\"\n>>> message.replace('dog', 'cat')\n'I really like cats.'\nRead in each line from the file you just created, learning_python.txt , and\nreplace the word Python with the name of another language, such as C  . Print\neach modified line to the screen .\nwriting to a file\nOne of the simplest ways to save data is to write it to a file. When you write\ntext to a file, the output will still be available after you close the terminal\ncontaining your program\u2019s output. You can examine output after a program\nfinishes running, and you can share the output files with others as well. You\ncan also write programs that read the text back into memory and work with\nit again later.\nWriting to an Empty File\nTo write text to a file, you need to call open() with a second argument telling\nPython that you want to write to the file. To see how this works, let\u2019s write a\nsimple message and store it in a file instead of printing it to the screen:\n write_ filename = 'programming.txt'\n message.py\nu with open(filename, 'w') as file_object:\nv     file_object.write(\"I love programming.\")\nThe call to open() in this example has two arguments u . The first argu -\nment is still the name of the file we want to open. The second argument, 'w',\ntells Python that we want to open the file in write mode . You can open a file\n\nin read mode ('r'), write mode ('w'), append mode ('a'), or a mode that allows\nyou to read and write to the file ('r+'). If you omit the mode argument,\nPython opens the file in read-only mode by default.\nThe open() function automatically creates the file you\u2019re writing to if it\ndoesn\u2019t already exist. However, be careful opening a file in write mode ('w')\nbecause if the file does exist, Python will erase the file before returning the\nfile object.\nAt v we use the write() method on the file object to write a string to\nthe file. This program has no terminal output, but if you open the file\nprogramming.txt, you\u2019ll see one line:\n programming.txt I love programming.\nThis file behaves like any other file on your computer. You can open it,\nwrite new text in it, copy from it, paste to it, and so forth.",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch10/ex_10_2.py"
+  },
+  "hints": [
+    "with open('learning_python.txt') as f:\n    for line in f: print(line.strip())",
+    "Use with open(...) as f \u2014 read or write one line at a time first.",
+    "Use try/except FileNotFoundError when reading files that may be missing."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 222
+}

@@ -1,0 +1,22 @@
+{
+  "id": "7-3",
+  "chapter_id": 7,
+  "chapter_title": "User Input and while Loops",
+  "title": "Multiples of Ten",
+  "prompt_md": "## Exercise 7-3: Multiples of Ten\n\nAsk the user for a number, and then report whether the\nnumber is a multiple of 10 or not .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch07/ex_7_3.py"
+  },
+  "hints": [
+    "number = int(input(\"Enter a number: \"))\nprint(number % 10 == 0)",
+    "Wrap input() in a loop or condition; test with the sample inputs.",
+    "For while loops with input, include a quit/break condition."
+  ],
+  "requires_input": true,
+  "stdin_lines": [
+    "10"
+  ],
+  "pdf_page": 150
+}

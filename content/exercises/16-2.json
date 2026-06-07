@@ -1,0 +1,20 @@
+{
+  "id": "16-2",
+  "chapter_id": 16,
+  "chapter_title": "Downloading Data",
+  "title": "Sitka-Death Valley Comparison",
+  "prompt_md": "## Exercise 16-2: Sitka-Death Valley Comparison\n\nThe temperature scales on the Sitka\nand Death Valley graphs reflect the different ranges of the data  . To accu-\nrately compare the temperature range in Sitka to that of Death Valley, you\nneed identical scales on the y-axis  . Change the settings for the y-axis on\none or both of the charts in Figures 16-5 and 16-6, and make a direct com -\nparison between temperature ranges in Sitka and Death Valley (or any two\nplaces you want to compare)  . You can also try plotting the two data sets on\nthe same chart  .\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch16/ex_16_2.py"
+  },
+  "hints": [
+    "Implement the 'Sitka-Death Valley Comparison' feature in your project files.",
+    "Open the file with csv or json, read one record, then process the full file.",
+    "Print a summary line after processing \u2014 count rows or show a sample."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 382
+}

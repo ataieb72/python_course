@@ -1,0 +1,20 @@
+{
+  "id": "4-3",
+  "chapter_id": 4,
+  "chapter_title": "Working with Lists",
+  "title": "Counting to Twenty",
+  "prompt_md": "## Exercise 4-3: Counting to Twenty\n\nUse a for loop to print the numbers from 1 to 20,\ninclusive .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch04/ex_4_3.py"
+  },
+  "hints": [
+    "for number in range(1, 21):\n    print(number)",
+    "Use range() or slicing \u2014 print one item at a time to verify.",
+    "For large ranges, confirm the first and last values look correct."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 86
+}

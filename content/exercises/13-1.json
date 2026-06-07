@@ -1,0 +1,20 @@
+{
+  "id": "13-1",
+  "chapter_id": 13,
+  "chapter_title": "Aliens!",
+  "title": "Stars",
+  "prompt_md": "## Exercise 13-1: Stars\n\nFind an image of a star. Make a grid of stars appear on the screen.\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch13/ex_13_1.py"
+  },
+  "hints": [
+    "Implement the 'Stars' feature in your project files.",
+    "Reuse your game loop pattern \u2014 add sprites as Rect-based classes.",
+    "Group related sprites in a pygame.sprite.Group for batch updates."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 298
+}

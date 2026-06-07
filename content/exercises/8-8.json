@@ -1,0 +1,24 @@
+{
+  "id": "8-8",
+  "chapter_id": 8,
+  "chapter_title": "Functions",
+  "title": "User Albums",
+  "prompt_md": "## Exercise 8-8: User Albums\n\nStart with your program from Exercise 8-7 . Write a while\nloop that allows users to enter an album\u2019s artist and title . Once you have that\ninformation, call make_album() with the user\u2019s input and print the dictionary\nthat\u2019s created . Be sure to include a quit value in the while loop .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch08/ex_8_8.py"
+  },
+  "hints": [
+    "while True:\n    artist = input('Artist (quit to stop): ')",
+    "Define the function, call it once, and check the return value.",
+    "Use default parameter values where the exercise suggests them."
+  ],
+  "requires_input": true,
+  "stdin_lines": [
+    "The Beatles",
+    "Abbey Road",
+    "quit"
+  ],
+  "pdf_page": 166
+}

@@ -1,0 +1,20 @@
+{
+  "id": "4-11",
+  "chapter_id": 4,
+  "chapter_title": "Working with Lists",
+  "title": "My Pizzas, Your Pizzas",
+  "prompt_md": "## Exercise 4-11: My Pizzas, Your Pizzas\n\nStart with your program from Exercise 4-1\n(page 60) . Make a copy of the list of pizzas, and call it friend_pizzas .\nThen, do the following:\n\u2022\t Add a new pizza to the original list .\n\u2022\t Add a different pizza to the list friend_pizzas .\n\u2022\t Prove that you have two separate lists . Print the message, My favorite\npizzas are:, and then use a for loop to print the first list . Print the message,\nMy friend\u2019s favorite pizzas are:, and then use a for loop to print the sec-\nond list . Make sure each new pizza is stored in the appropriate list .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch04/ex_4_11.py"
+  },
+  "hints": [
+    "friend_pizzas = my_pizzas[:] copies the list.",
+    "Use range() or slicing \u2014 print one item at a time to verify.",
+    "For large ranges, confirm the first and last values look correct."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 86
+}

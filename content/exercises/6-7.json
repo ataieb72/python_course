@@ -1,0 +1,20 @@
+{
+  "id": "6-7",
+  "chapter_id": 6,
+  "chapter_title": "Dictionaries",
+  "title": "People",
+  "prompt_md": "## Exercise 6-7: People\n\nStart with the program you wrote for Exercise 6-1 (page 102) .\nMake two new dictionaries representing different people, and store all three\ndictionaries in a list called people . Loop through your list of people . As you\nloop through the list, print everything you know about each person  .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch06/ex_6_7.py"
+  },
+  "hints": [
+    "people = [{'name': 'Ada'}, {'name': 'Bob'}]",
+    "Create the dictionary, then loop with .items() to print pairs.",
+    "Use f-strings when printing dictionary items for readable output."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 128
+}

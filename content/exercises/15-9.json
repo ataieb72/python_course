@@ -1,0 +1,20 @@
+{
+  "id": "15-9",
+  "chapter_id": 15,
+  "chapter_title": "Generating Data",
+  "title": "Multiplication",
+  "prompt_md": "## Exercise 15-9: Multiplication\n\nWhen you roll two dice, you usually add the two numbers\ntogether to get the result . Create a visualization that shows what happens if\nyou multiply these numbers instead .\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch15/ex_15_9.py"
+  },
+  "hints": [
+    "Implement the 'Multiplication' feature in your project files.",
+    "Import matplotlib.pyplot as plt; plot a small dataset before scaling up.",
+    "Label axes and set an appropriate figure size for readability."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 354
+}

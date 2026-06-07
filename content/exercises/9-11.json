@@ -1,0 +1,20 @@
+{
+  "id": "9-11",
+  "chapter_id": 9,
+  "chapter_title": "Classes",
+  "title": "Imported Admin",
+  "prompt_md": "## Exercise 9-11: Imported Admin\n\nStart with your work from Exercise 9-8 (page 178) .\nStore the classes User, Privileges, and Admin in one module . Create a sepa-\nrate file, make an Admin instance, and call show_privileges() to show that\neverything is working correctly .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch09/ex_9_11.py"
+  },
+  "hints": [
+    "from user import User\nfrom admin import Admin",
+    "Define the class with __init__, then create an instance and call its methods.",
+    "For inheritance exercises, call super().__init__() in the child class."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 194
+}

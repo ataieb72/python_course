@@ -1,0 +1,20 @@
+{
+  "id": "15-4",
+  "chapter_id": 15,
+  "chapter_title": "Generating Data",
+  "title": "Modified Random Walks",
+  "prompt_md": "## Exercise 15-4: Modified Random Walks\n\nIn the class RandomWalk, x_step and y_step are\ngenerated from the same set of conditions  . The direction is chosen randomly\nfrom the list [1, -1] and the distance from the list [0, 1, 2, 3, 4] . Modify the\nvalues in these lists to see what happens to the overall shape of your walks  . Try\na longer list of choices for the distance, such as 0 through 8, or remove the \u22121\nfrom the x or y direction list .\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch15/ex_15_4.py"
+  },
+  "hints": [
+    "Implement the 'Modified Random Walks' feature in your project files.",
+    "Import matplotlib.pyplot as plt; plot a small dataset before scaling up.",
+    "Label axes and set an appropriate figure size for readability."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 354
+}

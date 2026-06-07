@@ -1,0 +1,26 @@
+{
+  "name": "agent-smith-marketplace",
+  "owner": {
+    "name": "Sami El Fekih",
+    "email": "sami@saelfeki.com"
+  },
+  "metadata": {
+    "description": "Agent Smith — AI-powered multi-agent development workflow plugin for GitHub Copilot CLI",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "agent-smith",
+      "description": "AI-powered multi-agent development methodology. 3 agents, 12 skills — define, plan, build, test, secure, deploy, audit.",
+      "version": "1.0.0",
+      "source": ".",
+      "author": {
+        "name": "Sami El Fekih",
+        "url": "https://github.com/saelfeki"
+      },
+      "license": "MIT",
+      "keywords": ["workflow", "multi-agent", "tdd", "devops", "security", "audit"],
+      "category": "development"
+    }
+  ]
+}

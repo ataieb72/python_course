@@ -1,0 +1,20 @@
+{
+  "id": "15-3",
+  "chapter_id": 15,
+  "chapter_title": "Generating Data",
+  "title": "Molecular Motion",
+  "prompt_md": "## Exercise 15-3: Molecular Motion\n\nModify rw_visual.py by replacing plt.scatter() with\nplt.plot() . To simulate the path of a pollen grain on the surface of a drop of\nwater, pass in the rw.x_values and rw.y_values, and include a linewidth argu-\nment . Use 5000 instead of 50,000 points .\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch15/ex_15_3.py"
+  },
+  "hints": [
+    "Implement the 'Molecular Motion' feature in your project files.",
+    "Import matplotlib.pyplot as plt; plot a small dataset before scaling up.",
+    "Label axes and set an appropriate figure size for readability."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 354
+}

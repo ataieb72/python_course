@@ -1,0 +1,20 @@
+{
+  "id": "8-9",
+  "chapter_id": 8,
+  "chapter_title": "Functions",
+  "title": "Magicians",
+  "prompt_md": "## Exercise 8-9: Magicians\n\nMake a list of magician\u2019s names . Pass the list to a function\ncalled show_magicians(), which prints the name of each magician in the list .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch08/ex_8_9.py"
+  },
+  "hints": [
+    "def show_magicians(magicians):\n    for name in magicians: print(name)",
+    "Define the function, call it once, and check the return value.",
+    "Use default parameter values where the exercise suggests them."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 166
+}

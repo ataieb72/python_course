@@ -1,0 +1,20 @@
+{
+  "id": "15-1",
+  "chapter_id": 15,
+  "chapter_title": "Generating Data",
+  "title": "Cubes",
+  "prompt_md": "## Exercise 15-1: Cubes\n\nA number raised to the third power is a cube . Plot the first five\ncubic numbers, and then plot the first 5000 cubic numbers  .\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch15/ex_15_1.py"
+  },
+  "hints": [
+    "Implement the 'Cubes' feature in your project files.",
+    "Import matplotlib.pyplot as plt; plot a small dataset before scaling up.",
+    "Label axes and set an appropriate figure size for readability."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 354
+}

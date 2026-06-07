@@ -1,0 +1,20 @@
+{
+  "id": "4-15",
+  "chapter_id": 4,
+  "chapter_title": "Working with Lists",
+  "title": "Code Review",
+  "prompt_md": "## Exercise 4-15: Code Review\n\nChoose three of the programs you\u2019ve written in this chapter\nand modify each one to comply with PEP 8:\n\u2022\t Use four spaces for each indentation level  . Set your text editor to insert\nfour spaces every time you press tab, if you haven\u2019t already done so (see\nAppendix B for instructions on how to do this) .\n\u2022\t Use less than 80 characters on each line, and set your editor to show a\nvertical guideline at the 80th character position  .\n\u2022\t Don\u2019t use blank lines excessively in your program files .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch04/ex_4_15.py"
+  },
+  "hints": [
+    "Add comments explaining what each section of your code does.",
+    "Use range() or slicing \u2014 print one item at a time to verify.",
+    "For large ranges, confirm the first and last values look correct."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 86
+}

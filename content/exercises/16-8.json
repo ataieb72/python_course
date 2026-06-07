@@ -1,0 +1,20 @@
+{
+  "id": "16-8",
+  "chapter_id": 16,
+  "chapter_title": "Downloading Data",
+  "title": "Testing the country_codes Module",
+  "prompt_md": "## Exercise 16-8: Testing the country_codes Module\n\nWhen we wrote the country_codes\nmodule, we used print statements to check whether the get_country_code()\nfunction worked . Write a proper test for this function using what you learned in\nChapter 1 1 .\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch16/ex_16_8.py"
+  },
+  "hints": [
+    "Implement the 'Testing the country_codes Module' feature in your project files.",
+    "Open the file with csv or json, read one record, then process the full file.",
+    "Print a summary line after processing \u2014 count rows or show a sample."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 382
+}

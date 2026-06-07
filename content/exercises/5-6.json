@@ -1,0 +1,20 @@
+{
+  "id": "5-6",
+  "chapter_id": 5,
+  "chapter_title": "if Statements",
+  "title": "Stages of Life",
+  "prompt_md": "## Exercise 5-6: Stages of Life\n\nWrite an if-elif-else chain that determines a person\u2019s\nstage of life . Set a value for the variable age, and then:\n\u2022\t If the person is less than 2 years old, print a message that the person is\na baby .\n\u2022\t If the person is at least 2 years old but less than 4, print a message that\nthe person is a toddler .\n\u2022\t If the person is at least 4 years old but less than 13, print a message that\nthe person is a kid .\n\u2022\t If the person is at least 13 years old but less than 20, print a message that\nthe person is a teenager .\n\u2022\t If the person is at least 20 years old but less than 65, print a message that\nthe person is an adult .\n\u2022\t If the person is age 65 or older, print a message that the person is an\nelder .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch05/ex_5_6.py"
+  },
+  "hints": [
+    "Use if/elif chain checking different age ranges.",
+    "Write one if/elif chain for a single case before expanding.",
+    "Test both True and False branches with different variable values."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 108
+}

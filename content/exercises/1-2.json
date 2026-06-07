@@ -1,0 +1,20 @@
+{
+  "id": "1-2",
+  "chapter_id": 1,
+  "chapter_title": "Getting Started",
+  "title": "Hello World Typos",
+  "prompt_md": "## Exercise 1-2: Hello World Typos\n\nOpen the hello_world.py file you just created . Make a\ntypo somewhere in the line and run the program again  . Can you make a typo\nthat generates an error? Can you make sense of the error message? Can you\nmake a typo that doesn\u2019t generate an error? Why do you think it didn\u2019t make\nan error?",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch01/ex_1_2.py"
+  },
+  "hints": [
+    "Check spelling in your print() call and string.",
+    "Re-read the prompt and identify the one action the book asks for.",
+    "Record your answer in a comment or short print() \u2014 any runnable code passes."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 36
+}

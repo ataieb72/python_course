@@ -1,0 +1,20 @@
+{
+  "id": "9-12",
+  "chapter_id": 9,
+  "chapter_title": "Classes",
+  "title": "Multiple Modules",
+  "prompt_md": "## Exercise 9-12: Multiple Modules\n\nStore the User class in one module, and store the\nPrivileges and Admin classes in a separate module . In a separate file, create\nan Admin instance and call show_privileges() to show that everything is still\nworking correctly .\nthe Python standard library\nThe Python standard library  is a set of modules included with every Python\ninstallation. Now that you have a basic understanding of how classes work,\nyou can start to use modules like these that other programmers have writ -\nten. You can use any function or class in the standard library by including\na simple\nimport statement at the top of your file. Let\u2019s look at one class,\nOrderedDict, from the module collections.\n\nDictionaries allow you to connect pieces of information, but they don\u2019t\nkeep track of the order in which you add key-value pairs. If you\u2019re creating\na dictionary and want to keep track of the order in which key-value pairs\nare added, you can use the\nOrderedDict class from the collections module.\nInstances of the OrderedDict class behave almost exactly like dictionaries\nexcept they keep track of the order in which key-value pairs are added.\nLet\u2019s revisit the favorite_languages.py example from Chapter 6. This time\nwe\u2019ll keep track of the order in which people respond to the poll:\n     favorite_  u from collections import OrderedDict\nlanguages.py\nv favorite_languages = OrderedDict()\nw favorite_languages['jen'] = 'python'\nfavorite_languages['sarah'] = 'c'\nfavorite_languages['edward'] = 'ruby'\nfavorite_languages['phil'] = 'python'\nx for name, language in favorite_languages.items():\n    print(name.title() + \"'s favorite language is \" +\n        language.title() + \".\")\nWe begin by importing the OrderedDict class from the module\ncollections at u. At v we create an instance of the OrderedDict class\nand store this instance in favorite_languages . Notice there are no curly\nbrackets; the call to OrderedDict()  creates an empty ordered dictionary\nfor us and stores it in favorite_languages. We then add each name and lan-\nguage to favorite_languages  one at a time w. Now when we loop through\nfavorite_languages  at x, we know we\u2019ll always get responses back in the\norder they were added:\nJen's favorite language is Python.\nSarah's favorite language is C.\nEdward's favorite language is Ruby.\nPhil's favorite language is Python.\nThis is a great class to be aware of because it combines the main benefit\nof lists (retaining your original order) with the main feature of dictionaries\n(connecting pieces of information). As you begin to model real-world situa -\ntions that you care about, you\u2019ll probably come across a situation where an\nordered dictionary is exactly what you need. As you learn more about the\nstandard library, you\u2019ll become familiar with a number of modules like this\nthat help you handle common situations.",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch09/ex_9_12.py"
+  },
+  "hints": [
+    "Store User, Privileges, and Admin in separate modules.",
+    "Define the class with __init__, then create an instance and call its methods.",
+    "For inheritance exercises, call super().__init__() in the child class."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 194
+}

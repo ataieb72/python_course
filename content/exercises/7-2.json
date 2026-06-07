@@ -1,0 +1,22 @@
+{
+  "id": "7-2",
+  "chapter_id": 7,
+  "chapter_title": "User Input and while Loops",
+  "title": "Restaurant Seating",
+  "prompt_md": "## Exercise 7-2: Restaurant Seating\n\nWrite a program that asks the user how many people\nare in their dinner group . If the answer is more than eight, print a message say-\ning they\u2019ll have to wait for a table . Otherwise, report that their table is ready .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch07/ex_7_2.py"
+  },
+  "hints": [
+    "party = int(input(\"How many people? \"))",
+    "Wrap input() in a loop or condition; test with the sample inputs.",
+    "For while loops with input, include a quit/break condition."
+  ],
+  "requires_input": true,
+  "stdin_lines": [
+    "8"
+  ],
+  "pdf_page": 150
+}

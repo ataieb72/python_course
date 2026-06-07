@@ -1,0 +1,20 @@
+{
+  "id": "13-4",
+  "chapter_id": 13,
+  "chapter_title": "Aliens!",
+  "title": "Steady Rain",
+  "prompt_md": "## Exercise 13-4: Steady Rain\n\nModify your code in Exercise 13-3 so that when a row of\nraindrops disappears off the bottom of the screen, a new row appears at the\ntop of the screen and begins to fall.\n\nshooting aliens\nWe\u2019ve built our ship and a fleet of aliens, but when the bullets reach\nthe aliens, they simply pass through because we aren\u2019t checking for col-\nlisions. In game programming, collisions  happen when game elements\noverlap. To make the bullets shoot down aliens, we\u2019ll use the method\nsprite.groupcollide()  to look for collisions between members of two\ngroups.\nDetecting Bullet Collisions\nWe want to know right away when a bullet hits an alien so we can make an\nalien disappear as soon as it\u2019s hit. To do this, we\u2019ll look for collisions imme-\ndiately after updating a bullet\u2019s position.\nThe\nsprite.groupcollide() method compares each bullet\u2019s rect with each\nalien\u2019s rect and returns a dictionary containing the bullets and aliens that\nhave collided. Each key in the dictionary is a bullet, and the corresponding\nvalue is the alien that was hit. (We\u2019ll use this dictionary when we implement\na scoring system in Chapter 14.)\nUse this code to check for collisions in the\nupdate_bullets() function:\n game_ def update_bullets(aliens, bullets):\n functions.py     \"\"\"Update position of bullets and get rid of old bullets.\"\"\"\n    --snip--\n    # Check for any bullets that have hit aliens.\n    # If so, get rid of the bullet and the alien.\n    collisions = pygame.sprite.groupcollide(bullets, aliens, True, True)\nThe new line we added loops through each bullet in the group bullets\nand then loops through each alien in the group aliens. Whenever the rects\nof a bullet and alien overlap, groupcollide() adds a key-value pair to the dic -\ntionary it returns. The two True arguments tell Pygame whether to delete\nthe bullets and aliens that have collided. (To make a high-powered bullet\nthat\u2019s able to travel to the top of the screen, destroying every alien in its\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch13/ex_13_4.py"
+  },
+  "hints": [
+    "Implement the 'Steady Rain' feature in your project files.",
+    "Reuse your game loop pattern \u2014 add sprites as Rect-based classes.",
+    "Group related sprites in a pygame.sprite.Group for batch updates."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 298
+}

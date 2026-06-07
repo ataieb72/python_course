@@ -1,0 +1,20 @@
+{
+  "id": "2-5",
+  "chapter_id": 2,
+  "chapter_title": "Variables and Simple Data Types",
+  "title": "Famous Quote",
+  "prompt_md": "## Exercise 2-5: Famous Quote\n\nFind a quote from a famous person you admire . Print the\nquote and the name of its author . Your output should look something like the\nfollowing, including the quotation marks:\nAlbert Einstein once said, \u201cA person who never made a\nmistake never tried anything new.\u201d",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch02/ex_2_5.py"
+  },
+  "hints": [
+    "Include quotation marks around the quote in your output.",
+    "Start with a variable assignment, then use print() or a string method.",
+    "Match the exact string the exercise expects, including capitalization."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 52
+}

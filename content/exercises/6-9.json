@@ -1,0 +1,20 @@
+{
+  "id": "6-9",
+  "chapter_id": 6,
+  "chapter_title": "Dictionaries",
+  "title": "Favorite Places",
+  "prompt_md": "## Exercise 6-9: Favorite Places\n\nMake a dictionary called favorite_places . Think of three\nnames to use as keys in the dictionary, and store one to three favorite places\nfor each person . To make this exercise a bit more interesting, ask some friends\nto name a few of their favorite places  . Loop through the dictionary, and print\neach person\u2019s name and their favorite places .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch06/ex_6_9.py"
+  },
+  "hints": [
+    "favorite_places = {'ada': ['paris'], 'bob': ['tokyo', 'nyc']}",
+    "Create the dictionary, then loop with .items() to print pairs.",
+    "Use f-strings when printing dictionary items for readable output."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 128
+}

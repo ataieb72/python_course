@@ -1,0 +1,20 @@
+{
+  "id": "8-13",
+  "chapter_id": 8,
+  "chapter_title": "Functions",
+  "title": "User Profile",
+  "prompt_md": "## Exercise 8-13: User Profile\n\nStart with a copy of user_profile.py from page 153 . Build\na profile of yourself by calling build_profile(), using your first and last names\nand three other key-value pairs that describe you  .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch08/ex_8_13.py"
+  },
+  "hints": [
+    "build_profile('ada', 'lovelace', location='london')",
+    "Define the function, call it once, and check the return value.",
+    "Use default parameter values where the exercise suggests them."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 166
+}

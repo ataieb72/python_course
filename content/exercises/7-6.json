@@ -1,0 +1,24 @@
+{
+  "id": "7-6",
+  "chapter_id": 7,
+  "chapter_title": "User Input and while Loops",
+  "title": "Three Exits",
+  "prompt_md": "## Exercise 7-6: Three Exits\n\nWrite different versions of either Exercise 7-4 or Exercise 7-5\nthat do each of the following at least once:\n\u2022\t Use a conditional test in the while statement to stop the loop .\n\u2022\t Use an active variable to control how long the loop runs  .\n\u2022\t Use a break statement to exit the loop when the user enters a 'quit' value .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch07/ex_7_6.py"
+  },
+  "hints": [
+    "answer = input(\"Continue? yes/no/quit: \")",
+    "Wrap input() in a loop or condition; test with the sample inputs.",
+    "For while loops with input, include a quit/break condition."
+  ],
+  "requires_input": true,
+  "stdin_lines": [
+    "yes",
+    "no",
+    "quit"
+  ],
+  "pdf_page": 150
+}

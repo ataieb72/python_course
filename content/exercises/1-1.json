@@ -1,0 +1,20 @@
+{
+  "id": "1-1",
+  "chapter_id": 1,
+  "chapter_title": "Getting Started",
+  "title": "python.org",
+  "prompt_md": "## Exercise 1-1: python.org\n\nExplore the Python home page ( http://python.org/) to find\ntopics that interest you . As you become familiar with Python, different parts of\nthe site will be more useful to you .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch01/ex_1_1.py"
+  },
+  "hints": [
+    "Visit https://python.org and note one topic that interests you.",
+    "Re-read the prompt and identify the one action the book asks for.",
+    "Record your answer in a comment or short print() \u2014 any runnable code passes."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 36
+}

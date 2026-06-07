@@ -1,0 +1,20 @@
+{
+  "id": "5-9",
+  "chapter_id": 5,
+  "chapter_title": "if Statements",
+  "title": "No Users",
+  "prompt_md": "## Exercise 5-9: No Users\n\nAdd an if test to hello_admin.py to make sure the list of users is\nnot empty .\n\u2022\t If the list is empty, print the message We need to find some users!\n\u2022\t Remove all of the usernames from your list, and make sure the correct\nmessage is printed .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch05/ex_5_9.py"
+  },
+  "hints": [
+    "if users: ... else: print('We need to find some users!')",
+    "Write one if/elif chain for a single case before expanding.",
+    "Test both True and False branches with different variable values."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 108
+}

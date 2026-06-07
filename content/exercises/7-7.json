@@ -1,0 +1,20 @@
+{
+  "id": "7-7",
+  "chapter_id": 7,
+  "chapter_title": "User Input and while Loops",
+  "title": "Infinity",
+  "prompt_md": "## Exercise 7-7: Infinity\n\nWrite a loop that never ends, and run it . (To end the loop, press\nctrl-C or close the window displaying the output  .)",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch07/ex_7_7.py"
+  },
+  "hints": [
+    "while True:\n    print('running')  # press Ctrl+C to stop",
+    "Wrap input() in a loop or condition; test with the sample inputs.",
+    "For while loops with input, include a quit/break condition."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 150
+}

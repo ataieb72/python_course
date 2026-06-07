@@ -1,0 +1,20 @@
+{
+  "id": "19-3",
+  "chapter_id": 19,
+  "chapter_title": "User Accounts",
+  "title": "Refactoring",
+  "prompt_md": "## Exercise 19-3: Refactoring\n\nThere are two places in views.py where we make sure the\nuser associated with a topic matches the currently logged-in user  . Put the code\nfor this check in a function called check_topic_owner(), and call this function\nwhere appropriate .\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch19/ex_19_3.py"
+  },
+  "hints": [
+    "Follow the Django steps for 'Refactoring' in your local project.",
+    "Extend the Django user flow \u2014 check login, logout, or @login_required.",
+    "Redirect unauthorized users to login; flash a message on success."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 460
+}

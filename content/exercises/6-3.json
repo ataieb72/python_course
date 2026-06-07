@@ -1,0 +1,20 @@
+{
+  "id": "6-3",
+  "chapter_id": 6,
+  "chapter_title": "Dictionaries",
+  "title": "Glossary",
+  "prompt_md": "## Exercise 6-3: Glossary\n\nA Python dictionary can be used to model an actual dictionary  .\nHowever, to avoid confusion, let\u2019s call it a glossary .\n\u2022\t Think of five programming words you\u2019ve learned about in the previous\nchapters . Use these words as the keys in your glossary, and store their\nmeanings as values .\n\u2022\t Print each word and its meaning as neatly formatted output  . You might\nprint the word followed by a colon and then its meaning, or print the word\non one line and then print its meaning indented on a second line  . Use the\nnewline character (\n\\n) to insert a blank line between each word-meaning\npair in your output .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch06/ex_6_3.py"
+  },
+  "hints": [
+    "glossary = {'variable': 'A name for a value', ...}",
+    "Create the dictionary, then loop with .items() to print pairs.",
+    "Use f-strings when printing dictionary items for readable output."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 128
+}

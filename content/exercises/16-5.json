@@ -1,0 +1,20 @@
+{
+  "id": "16-5",
+  "chapter_id": 16,
+  "chapter_title": "Downloading Data",
+  "title": "All Countries",
+  "prompt_md": "## Exercise 16-5: All Countries\n\nOn the population maps we made in this section, our pro-\ngram couldn\u2019t automatically find two-letter codes for about 12 countries . Work\nout which countries are missing codes, and look through the COUNTRIES diction-\nary for the codes . Add an if-elif block to get_country_code() so it returns the\ncorrect country code values for these specific countries:\nif country_name == 'Yemen, Rep.'\n    return 'ye'\nelif --snip--\nPlace this code after the COUNTRIES loop but before the return None state-\nment . When you\u2019re finished, you should see a more complete map .\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch16/ex_16_5.py"
+  },
+  "hints": [
+    "Implement the 'All Countries' feature in your project files.",
+    "Open the file with csv or json, read one record, then process the full file.",
+    "Print a summary line after processing \u2014 count rows or show a sample."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 382
+}

@@ -1,0 +1,20 @@
+{
+  "id": "10-10",
+  "chapter_id": 10,
+  "chapter_title": "Files and Exceptions",
+  "title": "Common Words",
+  "prompt_md": "## Exercise 10-10: Common Words\n\nVisit Project Gutenberg ( http://gutenberg.org/ )\nand find a few texts you\u2019d like to analyze . Download the text files for these\nworks, or copy the raw text from your browser into a text file on your\ncomputer .\nYou can use the count() method to find out how many times a word or\nphrase appears in a string . For example, the following code counts the number\nof times 'row' appears in a string:\n>>> line = \"Row, row, row your boat\"\n>>> line.count('row')\n2\n>>> line.lower().count('row')\n3\nNotice that converting the string to lowercase using lower() catches\nall appearances of the word you\u2019re looking for, regardless of how it\u2019s\nformatted  .\nWrite a program that reads the files you found at Project Gutenberg and\ndetermines how many times the word 'the' appears in each text .\nstoring data\nMany of your programs will ask users to input certain kinds of information.\nYou might allow users to store preferences in a game or provide data for a\nvisualization. Whatever the focus of your program is, you\u2019ll store the infor -\nmation users provide in data structures such as lists and dictionaries. When\nusers close a program, you\u2019ll almost always want to save the information\nthey entered. A simple way to do this involves storing your data using the\njson module.\n\nThe json module allows you to dump simple Python data structures into a\nfile and load the data from that file the next time the program runs. You can\nalso use json to share data between different Python programs. Even better,\nthe JSON data format is not specific to Python, so you can share data you\nstore in the JSON format with people who work in many other programming\nlanguages. It\u2019s a useful and portable format, and it\u2019s easy to learn.",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch10/ex_10_10.py"
+  },
+  "hints": [
+    "import json\nnumbers = [2, 3, 5, 7, 11, 13]",
+    "Use with open(...) as f \u2014 read or write one line at a time first.",
+    "Use try/except FileNotFoundError when reading files that may be missing."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 222
+}

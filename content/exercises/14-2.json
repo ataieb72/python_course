@@ -1,0 +1,20 @@
+{
+  "id": "14-2",
+  "chapter_id": 14,
+  "chapter_title": "Scoring",
+  "title": "Target Practice",
+  "prompt_md": "## Exercise 14-2: Target Practice\n\nCreate a rectangle at the right edge of the screen that\nmoves up and down at a steady rate . Then have a ship appear on the left\nside of the screen that the player can move up and down while firing bullets\nat the moving, rectangular target . Add a Play button that starts the game, and\nwhen the player misses the target three times, end the game and make the Play\nbutton reappear . Let the player restart the game with this Play button .\n\nScoring   299\nl eveling up\nIn our current game, once a player shoots down the entire alien fleet, the\nplayer reaches a new level, but the game difficulty doesn\u2019t change. Let\u2019s\nliven things up a bit and make the game more challenging by increasing\nthe speed of the game each time a player clears the screen.\nModifying the Speed Settings\nWe\u2019ll first reorganize the Settings class to group the game settings into\nstatic and changing ones. We\u2019ll also make sure that settings that change\nover the course of a game reset when we start a new game. Here\u2019s the\n__init__() method for settings.py:\n settings.py     def __init__(self):\n        \"\"\"Initialize the game's static settings.\"\"\"\n        # Screen settings\n        self.screen_width = 1200\n        self.screen_height = 800\n        self.bg_color = (230, 230, 230)\n\n# Ship settings\n        self.ship_limit = 3\n\n# Bullet settings\n        self.bullet_width = 3\n        self.bullet_height = 15\n        self.bullet_color = 60, 60, 60\n        self.bullets_allowed = 3\n\n# Alien settings\n        self.fleet_drop_speed = 10\n\n# How quickly the game speeds up\nu         self.speedup_scale = 1.1\nv         self.initialize_dynamic_settings()\nWe continue to initialize the settings that stay constant in the __init__()\nmethod. At u  we add a speedup_scale setting to control how quickly the\ngame speeds up: a value of 2 will double the game speed every time the\nplayer reaches a new level; a value of 1 will keep the speed constant. A speed\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch14/ex_14_2.py"
+  },
+  "hints": [
+    "Implement the 'Target Practice' feature in your project files.",
+    "Find the scoring logic in the game loop and update a score variable.",
+    "Store high score in settings and reset score when starting a new game."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 324
+}

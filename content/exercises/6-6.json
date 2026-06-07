@@ -1,0 +1,20 @@
+{
+  "id": "6-6",
+  "chapter_id": 6,
+  "chapter_title": "Dictionaries",
+  "title": "Polling",
+  "prompt_md": "## Exercise 6-6: Polling\n\nUse the code in favorite_languages.py (page 104) .\n\u2022\t Make a list of people who should take the favorite languages poll  . Include\nsome names that are already in the dictionary and some that are not  .\n\u2022\t Loop through the list of people who should take the poll  . If they have\nalready taken the poll, print a message thanking them for responding  .\nIf they have not yet taken the poll, print a message inviting them to take\nthe poll .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch06/ex_6_6.py"
+  },
+  "hints": [
+    "Loop through names; check if each name is a key in favorite_languages.",
+    "Create the dictionary, then loop with .items() to print pairs.",
+    "Use f-strings when printing dictionary items for readable output."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 128
+}

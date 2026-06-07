@@ -1,0 +1,20 @@
+{
+  "id": "9-6",
+  "chapter_id": 9,
+  "chapter_title": "Classes",
+  "title": "Ice Cream Stand",
+  "prompt_md": "## Exercise 9-6: Ice Cream Stand\n\nAn ice cream stand is a specific kind of restaurant . Write\na class called IceCreamStand that inherits from the Restaurant class you wrote\nin Exercise 9-1 (page 166) or Exercise 9-4 (page 171) . Either version of\nthe class will work; just pick the one you like better . Add an attribute called\nflavors that stores a list of ice cream flavors . Write a method that displays\nthese flavors . Create an instance of IceCreamStand, and call this method .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch09/ex_9_6.py"
+  },
+  "hints": [
+    "class Battery:\n    def __init__(self, battery_size=75): ...",
+    "Define the class with __init__, then create an instance and call its methods.",
+    "For inheritance exercises, call super().__init__() in the child class."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 194
+}

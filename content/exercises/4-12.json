@@ -1,0 +1,20 @@
+{
+  "id": "4-12",
+  "chapter_id": 4,
+  "chapter_title": "Working with Lists",
+  "title": "More Loops",
+  "prompt_md": "## Exercise 4-12: More Loops\n\nAll versions of foods.py in this section have avoided using\nfor loops when printing to save space . Choose a version of foods.py, and\nwrite two for loops to print each list of foods .\ntuples\nLists work well for storing sets of items that can change throughout the\nlife of a program. The ability to modify lists is particularly important when\nyou\u2019re working with a list of users on a website or a list of characters in a\ngame. However, sometimes you\u2019ll want to create a list of items that cannot\nchange. Tuples allow you to do just that. Python refers to values that cannot\nchange as immutable, and an immutable list is called a tuple .\nDefining a Tuple\nA tuple looks just like a list except you use parentheses instead of square\nbrackets. Once you define a tuple, you can access individual elements by\nusing each item\u2019s index, just as you would for a list.\n\nFor example, if we have a rectangle that should always be a certain size,\nwe can ensure that its size doesn\u2019t change by putting the dimensions into a\ntuple:\n dimensions.py   u dimensions = (200, 50)\nv print(dimensions[0])\nprint(dimensions[1])\nWe define the tuple dimensions at u, using parentheses instead of square\nbrackets. At v we print each element in the tuple individually, using the\nsame syntax we\u2019ve been using to access elements in a list:\n200\n50\nLet\u2019s see what happens if we try to change one of the items in the tuple\ndimensions:\ndimensions = (200, 50)\nu dimensions[0] = 250\nThe code at u tries to change the value of the first dimension, but\nPython returns a type error. Basically, because we\u2019re trying to alter a tuple,\nwhich can\u2019t be done to that type of object, Python tells us we can\u2019t assign a\nnew value to an item in a tuple:\nTraceback (most recent call last):\n  File \"dimensions.py\", line 3, in <module>\n    dimensions[0] = 250\nTypeError: 'tuple' object does not support item assignment\nThis is beneficial because we want Python to raise an error when a line\nof code tries to change the dimensions of the rectangle.\nLooping Through All Values in a Tuple\nYou can loop over all the values in a tuple using a for loop, just as you did\nwith a list:\ndimensions = (200, 50)\nfor dimension in dimensions:\n    print(dimension)\nPython returns all the elements in the tuple, just as it would for a list:\n200\n50\n\nWriting over a Tuple\nAlthough you can\u2019t modify a tuple, you can assign a new value to a variable\nthat holds a tuple. So if we wanted to change our dimensions, we could\nredefine the entire tuple:\nu dimensions = (200, 50)\nprint(\"Original dimensions:\")\nfor dimension in dimensions:\n    print(dimension)\n\nv dimensions = (400, 100)\nw print(\"\\nModified dimensions:\")\nfor dimension in dimensions:\n    print(dimension)\nThe block at u defines the original tuple and prints the initial dimen -\nsions. At v, we store a new tuple in the variable dimensions. We then print the\nnew dimensions at w. Python doesn\u2019t raise any errors this time, because\noverwriting a variable is valid:\nOriginal dimensions:\n200\n50\nModified dimensions:\n400\n100\nWhen compared with lists, tuples are simple data structures. Use them\nwhen you want to store a set of values that should not be changed through-\nout the life of a program.",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch04/ex_4_12.py"
+  },
+  "hints": [
+    "Use one for loop for foods and another for animals.",
+    "Use range() or slicing \u2014 print one item at a time to verify.",
+    "For large ranges, confirm the first and last values look correct."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 86
+}

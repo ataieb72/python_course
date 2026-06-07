@@ -1,0 +1,20 @@
+{
+  "id": "3-10",
+  "chapter_id": 3,
+  "chapter_title": "Introducing Lists",
+  "title": "Every Function",
+  "prompt_md": "## Exercise 3-10: Every Function\n\nThink of something you could store in a list . For example,\nyou could make a list of mountains, rivers, countries, cities, languages, or any-\nthing else you\u2019d like . Write a program that creates a list containing these items\nand then uses each function introduced in this chapter at least once  .\navoiding Index errors when w orking with lists\nOne type of error is common to see when you\u2019re working with lists for the\nfirst time. Let\u2019s say you have a list with three items, and you ask for the\nfourth item:\nmotorcycles = ['honda', 'yamaha', 'suzuki']\nprint(motorcycles[3])\n\nThis example results in an index error :\nTraceback (most recent call last):\n  File \"motorcycles.py\", line 3, in <module>\n    print(motorcycles[3])\nIndexError: list index out of range\nPython attempts to give you the item at index 3. But when it searches\nthe list, no item in motorcycles has an index of 3. Because of the off-by-one\nnature of indexing in lists, this error is typical. People think the third item\nis item number 3, because they start counting at 1. But in Python the third\nitem is number 2, because it starts indexing at 0.\nAn index error means Python can\u2019t figure out the index you requested. If\nan index error occurs in your program, try adjusting the index you\u2019re asking\nfor by one. Then run the program again to see if the results are correct.\nKeep in mind that whenever you want to access the last item in a list\nyou use the index\n-1. This will always work, even if your list has changed\nsize since the last time you accessed it:\nmotorcycles = ['honda', 'yamaha', 'suzuki']\nprint(motorcycles[-1])\nThe index -1 always returns the last item in a list, in this case the value\n'suzuki':\n'suzuki'\nThe only time this approach will cause an error is when you request the\nlast item from an empty list:\nmotorcycles = []\nprint(motorcycles[-1])\nNo items are in motorcycles, so Python returns another index error:\nTraceback (most recent call last):\n  File \"motorcyles.py\", line 3, in <module>\n    print(motorcycles[-1])\nIndexError: list index out of range\nnote  If an index error occurs and you can\u2019t figure out how to resolve it, try printing your\nlist or just printing the length of your list. Your list might look much different than\nyou thought it did, especially if it has been managed dynamically by your program.\nSeeing the actual list, or the exact number of items in your list, can help you sort out\nsuch logical errors.",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch03/ex_3_10.py"
+  },
+  "hints": [
+    "Use len(), sorted(), reverse(), sort(), and len() again.",
+    "Build a small list first, then loop or index into it.",
+    "Use descriptive list names and print each element on its own line."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 70
+}

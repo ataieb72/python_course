@@ -1,0 +1,1054 @@
+{
+  "parts": [
+    {
+      "id": "part-1",
+      "title": "Basics",
+      "order": 1,
+      "chapters": [
+        {
+          "id": 1,
+          "title": "Getting Started",
+          "order": 1,
+          "exercises": [
+            {
+              "id": "1-1",
+              "title": "python.org",
+              "order": 1
+            },
+            {
+              "id": "1-2",
+              "title": "Hello World Typos",
+              "order": 2
+            },
+            {
+              "id": "1-3",
+              "title": "Infinite Skills",
+              "order": 3
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Variables and Simple Data Types",
+          "order": 2,
+          "exercises": [
+            {
+              "id": "2-1",
+              "title": "Simple Message",
+              "order": 1
+            },
+            {
+              "id": "2-2",
+              "title": "Simple Messages",
+              "order": 2
+            },
+            {
+              "id": "2-3",
+              "title": "Personal Message",
+              "order": 3
+            },
+            {
+              "id": "2-4",
+              "title": "Name Cases",
+              "order": 4
+            },
+            {
+              "id": "2-5",
+              "title": "Famous Quote",
+              "order": 5
+            },
+            {
+              "id": "2-6",
+              "title": "Famous Quote 2",
+              "order": 6
+            },
+            {
+              "id": "2-7",
+              "title": "Stripping Names",
+              "order": 7
+            },
+            {
+              "id": "2-8",
+              "title": "Number Eight",
+              "order": 8
+            },
+            {
+              "id": "2-9",
+              "title": "Favorite Number",
+              "order": 9
+            },
+            {
+              "id": "2-10",
+              "title": "Adding Comments",
+              "order": 10
+            },
+            {
+              "id": "2-11",
+              "title": "Zen of Python",
+              "order": 11
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "title": "Introducing Lists",
+          "order": 3,
+          "exercises": [
+            {
+              "id": "3-1",
+              "title": "Names",
+              "order": 1
+            },
+            {
+              "id": "3-2",
+              "title": "Greetings",
+              "order": 2
+            },
+            {
+              "id": "3-3",
+              "title": "Your Own List",
+              "order": 3
+            },
+            {
+              "id": "3-4",
+              "title": "Guest List",
+              "order": 4
+            },
+            {
+              "id": "3-5",
+              "title": "Changing Guest List",
+              "order": 5
+            },
+            {
+              "id": "3-6",
+              "title": "More Guests",
+              "order": 6
+            },
+            {
+              "id": "3-7",
+              "title": "Shrinking Guest List",
+              "order": 7
+            },
+            {
+              "id": "3-8",
+              "title": "Seeing the World",
+              "order": 8
+            },
+            {
+              "id": "3-9",
+              "title": "Dinner Guests",
+              "order": 9
+            },
+            {
+              "id": "3-10",
+              "title": "Every Function",
+              "order": 10
+            },
+            {
+              "id": "3-11",
+              "title": "Intentional Error",
+              "order": 11
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "title": "Working with Lists",
+          "order": 4,
+          "exercises": [
+            {
+              "id": "4-1",
+              "title": "Pizzas",
+              "order": 1
+            },
+            {
+              "id": "4-2",
+              "title": "Animals",
+              "order": 2
+            },
+            {
+              "id": "4-3",
+              "title": "Counting to Twenty",
+              "order": 3
+            },
+            {
+              "id": "4-4",
+              "title": "One Million",
+              "order": 4
+            },
+            {
+              "id": "4-5",
+              "title": "Summing a Million",
+              "order": 5
+            },
+            {
+              "id": "4-6",
+              "title": "Odd Numbers",
+              "order": 6
+            },
+            {
+              "id": "4-7",
+              "title": "Threes",
+              "order": 7
+            },
+            {
+              "id": "4-8",
+              "title": "Cubes",
+              "order": 8
+            },
+            {
+              "id": "4-9",
+              "title": "Cube Comprehension",
+              "order": 9
+            },
+            {
+              "id": "4-10",
+              "title": "Slices",
+              "order": 10
+            },
+            {
+              "id": "4-11",
+              "title": "My Pizzas, Your Pizzas",
+              "order": 11
+            },
+            {
+              "id": "4-12",
+              "title": "More Loops",
+              "order": 12
+            },
+            {
+              "id": "4-13",
+              "title": "Buffet",
+              "order": 13
+            },
+            {
+              "id": "4-14",
+              "title": "PEP 8",
+              "order": 14
+            },
+            {
+              "id": "4-15",
+              "title": "Code Review",
+              "order": 15
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "title": "if Statements",
+          "order": 5,
+          "exercises": [
+            {
+              "id": "5-1",
+              "title": "Conditional Tests",
+              "order": 1
+            },
+            {
+              "id": "5-2",
+              "title": "More Conditional Tests",
+              "order": 2
+            },
+            {
+              "id": "5-3",
+              "title": "Alien Colors #1",
+              "order": 3
+            },
+            {
+              "id": "5-4",
+              "title": "Alien Colors #2",
+              "order": 4
+            },
+            {
+              "id": "5-5",
+              "title": "Alien Colors #3",
+              "order": 5
+            },
+            {
+              "id": "5-6",
+              "title": "Stages of Life",
+              "order": 6
+            },
+            {
+              "id": "5-7",
+              "title": "Favorite Fruit",
+              "order": 7
+            },
+            {
+              "id": "5-8",
+              "title": "Hello Admin",
+              "order": 8
+            },
+            {
+              "id": "5-9",
+              "title": "No Users",
+              "order": 9
+            },
+            {
+              "id": "5-10",
+              "title": "Checking Usernames",
+              "order": 10
+            },
+            {
+              "id": "5-11",
+              "title": "Ordinal Numbers",
+              "order": 11
+            },
+            {
+              "id": "5-12",
+              "title": "Styling if statements",
+              "order": 12
+            },
+            {
+              "id": "5-13",
+              "title": "Your Ideas",
+              "order": 13
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "title": "Dictionaries",
+          "order": 6,
+          "exercises": [
+            {
+              "id": "6-1",
+              "title": "Person",
+              "order": 1
+            },
+            {
+              "id": "6-2",
+              "title": "Favorite Numbers",
+              "order": 2
+            },
+            {
+              "id": "6-3",
+              "title": "Glossary",
+              "order": 3
+            },
+            {
+              "id": "6-4",
+              "title": "Glossary 2",
+              "order": 4
+            },
+            {
+              "id": "6-5",
+              "title": "Rivers",
+              "order": 5
+            },
+            {
+              "id": "6-6",
+              "title": "Polling",
+              "order": 6
+            },
+            {
+              "id": "6-7",
+              "title": "People",
+              "order": 7
+            },
+            {
+              "id": "6-8",
+              "title": "Pets",
+              "order": 8
+            },
+            {
+              "id": "6-9",
+              "title": "Favorite Places",
+              "order": 9
+            },
+            {
+              "id": "6-10",
+              "title": "Favorite Numbers",
+              "order": 10
+            },
+            {
+              "id": "6-11",
+              "title": "Cities",
+              "order": 11
+            },
+            {
+              "id": "6-12",
+              "title": "Extensions",
+              "order": 12
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "title": "User Input and while Loops",
+          "order": 7,
+          "exercises": [
+            {
+              "id": "7-1",
+              "title": "Rental Car",
+              "order": 1
+            },
+            {
+              "id": "7-2",
+              "title": "Restaurant Seating",
+              "order": 2
+            },
+            {
+              "id": "7-3",
+              "title": "Multiples of Ten",
+              "order": 3
+            },
+            {
+              "id": "7-4",
+              "title": "Pizza Toppings",
+              "order": 4
+            },
+            {
+              "id": "7-5",
+              "title": "Movie Tickets",
+              "order": 5
+            },
+            {
+              "id": "7-6",
+              "title": "Three Exits",
+              "order": 6
+            },
+            {
+              "id": "7-7",
+              "title": "Infinity",
+              "order": 7
+            },
+            {
+              "id": "7-8",
+              "title": "Deli",
+              "order": 8
+            },
+            {
+              "id": "7-9",
+              "title": "No Pastrami",
+              "order": 9
+            },
+            {
+              "id": "7-10",
+              "title": "Dream Vacation",
+              "order": 10
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "title": "Functions",
+          "order": 8,
+          "exercises": [
+            {
+              "id": "8-1",
+              "title": "Message",
+              "order": 1
+            },
+            {
+              "id": "8-2",
+              "title": "Favorite Book",
+              "order": 2
+            },
+            {
+              "id": "8-3",
+              "title": "T-Shirt",
+              "order": 3
+            },
+            {
+              "id": "8-4",
+              "title": "Large Shirts",
+              "order": 4
+            },
+            {
+              "id": "8-5",
+              "title": "Cities",
+              "order": 5
+            },
+            {
+              "id": "8-6",
+              "title": "City Names",
+              "order": 6
+            },
+            {
+              "id": "8-7",
+              "title": "Album",
+              "order": 7
+            },
+            {
+              "id": "8-8",
+              "title": "User Albums",
+              "order": 8
+            },
+            {
+              "id": "8-9",
+              "title": "Magicians",
+              "order": 9
+            },
+            {
+              "id": "8-10",
+              "title": "Great Magicians",
+              "order": 10
+            },
+            {
+              "id": "8-11",
+              "title": "Unchanged Magicians",
+              "order": 11
+            },
+            {
+              "id": "8-12",
+              "title": "Sandwiches",
+              "order": 12
+            },
+            {
+              "id": "8-13",
+              "title": "User Profile",
+              "order": 13
+            },
+            {
+              "id": "8-14",
+              "title": "Cars",
+              "order": 14
+            },
+            {
+              "id": "8-15",
+              "title": "Printing Models",
+              "order": 15
+            },
+            {
+              "id": "8-16",
+              "title": "Imports",
+              "order": 16
+            },
+            {
+              "id": "8-17",
+              "title": "Styling Functions",
+              "order": 17
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "title": "Classes",
+          "order": 9,
+          "exercises": [
+            {
+              "id": "9-1",
+              "title": "Restaurant",
+              "order": 1
+            },
+            {
+              "id": "9-2",
+              "title": "Three Restaurants",
+              "order": 2
+            },
+            {
+              "id": "9-3",
+              "title": "Users",
+              "order": 3
+            },
+            {
+              "id": "9-4",
+              "title": "Number Served",
+              "order": 4
+            },
+            {
+              "id": "9-5",
+              "title": "Login Attempts",
+              "order": 5
+            },
+            {
+              "id": "9-6",
+              "title": "Ice Cream Stand",
+              "order": 6
+            },
+            {
+              "id": "9-7",
+              "title": "Admin",
+              "order": 7
+            },
+            {
+              "id": "9-8",
+              "title": "Privileges",
+              "order": 8
+            },
+            {
+              "id": "9-9",
+              "title": "Battery Upgrade",
+              "order": 9
+            },
+            {
+              "id": "9-10",
+              "title": "Imported Restaurant",
+              "order": 10
+            },
+            {
+              "id": "9-11",
+              "title": "Imported Admin",
+              "order": 11
+            },
+            {
+              "id": "9-12",
+              "title": "Multiple Modules",
+              "order": 12
+            },
+            {
+              "id": "9-13",
+              "title": "OrderedDict Rewrite",
+              "order": 13
+            },
+            {
+              "id": "9-14",
+              "title": "Dice",
+              "order": 14
+            },
+            {
+              "id": "9-15",
+              "title": "Python Module of the Week",
+              "order": 15
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "title": "Files and Exceptions",
+          "order": 10,
+          "exercises": [
+            {
+              "id": "10-1",
+              "title": "Learning Python",
+              "order": 1
+            },
+            {
+              "id": "10-2",
+              "title": "Learning C",
+              "order": 2
+            },
+            {
+              "id": "10-3",
+              "title": "Guest",
+              "order": 3
+            },
+            {
+              "id": "10-4",
+              "title": "Guest Book",
+              "order": 4
+            },
+            {
+              "id": "10-5",
+              "title": "Programming Poll",
+              "order": 5
+            },
+            {
+              "id": "10-6",
+              "title": "Addition",
+              "order": 6
+            },
+            {
+              "id": "10-7",
+              "title": "Addition Calculator",
+              "order": 7
+            },
+            {
+              "id": "10-8",
+              "title": "Cats and Dogs",
+              "order": 8
+            },
+            {
+              "id": "10-9",
+              "title": "Silent Cats and Dogs",
+              "order": 9
+            },
+            {
+              "id": "10-10",
+              "title": "Common Words",
+              "order": 10
+            },
+            {
+              "id": "10-11",
+              "title": "Favorite Number",
+              "order": 11
+            },
+            {
+              "id": "10-12",
+              "title": "Favorite Number Remembered",
+              "order": 12
+            },
+            {
+              "id": "10-13",
+              "title": "Verify User",
+              "order": 13
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "title": "Testing Your Code",
+          "order": 11,
+          "exercises": [
+            {
+              "id": "11-1",
+              "title": "City, Country",
+              "order": 1
+            },
+            {
+              "id": "11-2",
+              "title": "Population",
+              "order": 2
+            },
+            {
+              "id": "11-3",
+              "title": "Employee",
+              "order": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-2",
+      "title": "Projects",
+      "order": 2,
+      "coming_soon": false,
+      "chapters": [
+        {
+          "id": 12,
+          "title": "A Ship That Fires Bullets",
+          "order": 12,
+          "exercises": [
+            {
+              "id": "12-1",
+              "title": "Blue Sky",
+              "order": 1
+            },
+            {
+              "id": "12-2",
+              "title": "Game Character",
+              "order": 2
+            },
+            {
+              "id": "12-3",
+              "title": "Rocket",
+              "order": 3
+            },
+            {
+              "id": "12-4",
+              "title": "Keys",
+              "order": 4
+            },
+            {
+              "id": "12-5",
+              "title": "Sideways Shooter",
+              "order": 5
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "title": "Aliens!",
+          "order": 13,
+          "exercises": [
+            {
+              "id": "13-1",
+              "title": "Stars",
+              "order": 1
+            },
+            {
+              "id": "13-2",
+              "title": "Better Stars",
+              "order": 2
+            },
+            {
+              "id": "13-3",
+              "title": "Raindrops",
+              "order": 3
+            },
+            {
+              "id": "13-4",
+              "title": "Steady Rain",
+              "order": 4
+            },
+            {
+              "id": "13-5",
+              "title": "Catch",
+              "order": 5
+            },
+            {
+              "id": "13-6",
+              "title": "Game Over",
+              "order": 6
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "title": "Scoring",
+          "order": 14,
+          "exercises": [
+            {
+              "id": "14-1",
+              "title": "Press P to Play",
+              "order": 1
+            },
+            {
+              "id": "14-2",
+              "title": "Target Practice",
+              "order": 2
+            },
+            {
+              "id": "14-3",
+              "title": "Challenging Target Practice",
+              "order": 3
+            },
+            {
+              "id": "14-4",
+              "title": "All-Time High Score",
+              "order": 4
+            },
+            {
+              "id": "14-5",
+              "title": "Refactoring",
+              "order": 5
+            },
+            {
+              "id": "14-6",
+              "title": "Expanding Alien Invasion",
+              "order": 6
+            }
+          ]
+        },
+        {
+          "id": 15,
+          "title": "Generating Data",
+          "order": 15,
+          "exercises": [
+            {
+              "id": "15-1",
+              "title": "Cubes",
+              "order": 1
+            },
+            {
+              "id": "15-2",
+              "title": "Colored Cubes",
+              "order": 2
+            },
+            {
+              "id": "15-3",
+              "title": "Molecular Motion",
+              "order": 3
+            },
+            {
+              "id": "15-4",
+              "title": "Modified Random Walks",
+              "order": 4
+            },
+            {
+              "id": "15-5",
+              "title": "Refactoring",
+              "order": 5
+            },
+            {
+              "id": "15-6",
+              "title": "Automatic Labels",
+              "order": 6
+            },
+            {
+              "id": "15-7",
+              "title": "Two D8s",
+              "order": 7
+            },
+            {
+              "id": "15-8",
+              "title": "Three Dice",
+              "order": 8
+            },
+            {
+              "id": "15-9",
+              "title": "Multiplication",
+              "order": 9
+            },
+            {
+              "id": "15-10",
+              "title": "Practicing with Both Libraries",
+              "order": 10
+            }
+          ]
+        },
+        {
+          "id": 16,
+          "title": "Downloading Data",
+          "order": 16,
+          "exercises": [
+            {
+              "id": "16-1",
+              "title": "San Francisco",
+              "order": 1
+            },
+            {
+              "id": "16-2",
+              "title": "Sitka-Death Valley Comparison",
+              "order": 2
+            },
+            {
+              "id": "16-3",
+              "title": "Rainfall",
+              "order": 3
+            },
+            {
+              "id": "16-4",
+              "title": "Explore",
+              "order": 4
+            },
+            {
+              "id": "16-5",
+              "title": "All Countries",
+              "order": 5
+            },
+            {
+              "id": "16-6",
+              "title": "Gross Domestic Product",
+              "order": 6
+            },
+            {
+              "id": "16-7",
+              "title": "Choose Your Own Data",
+              "order": 7
+            },
+            {
+              "id": "16-8",
+              "title": "Testing the country_codes Module",
+              "order": 8
+            }
+          ]
+        },
+        {
+          "id": 17,
+          "title": "Working with APIs",
+          "order": 17,
+          "exercises": [
+            {
+              "id": "17-1",
+              "title": "Other Languages",
+              "order": 1
+            },
+            {
+              "id": "17-2",
+              "title": "Active Discussions",
+              "order": 2
+            },
+            {
+              "id": "17-3",
+              "title": "Testing python_repos.py",
+              "order": 3
+            }
+          ]
+        },
+        {
+          "id": 18,
+          "title": "Getting Started with Django",
+          "order": 18,
+          "exercises": [
+            {
+              "id": "18-1",
+              "title": "New Projects",
+              "order": 1
+            },
+            {
+              "id": "18-2",
+              "title": "Short Entries",
+              "order": 2
+            },
+            {
+              "id": "18-3",
+              "title": "The Django API",
+              "order": 3
+            },
+            {
+              "id": "18-4",
+              "title": "Pizzeria",
+              "order": 4
+            },
+            {
+              "id": "18-5",
+              "title": "Meal Planner",
+              "order": 5
+            },
+            {
+              "id": "18-6",
+              "title": "Pizzeria Home Page",
+              "order": 6
+            },
+            {
+              "id": "18-7",
+              "title": "Template Documentation",
+              "order": 7
+            },
+            {
+              "id": "18-8",
+              "title": "Pizzeria Pages",
+              "order": 8
+            }
+          ]
+        },
+        {
+          "id": 19,
+          "title": "User Accounts",
+          "order": 19,
+          "exercises": [
+            {
+              "id": "19-1",
+              "title": "Blog",
+              "order": 1
+            },
+            {
+              "id": "19-2",
+              "title": "Blog Accounts",
+              "order": 2
+            },
+            {
+              "id": "19-3",
+              "title": "Refactoring",
+              "order": 3
+            },
+            {
+              "id": "19-4",
+              "title": "Protecting new_entry",
+              "order": 4
+            },
+            {
+              "id": "19-5",
+              "title": "Protected Blog",
+              "order": 5
+            }
+          ]
+        },
+        {
+          "id": 20,
+          "title": "Styling and Deploying an App",
+          "order": 20,
+          "exercises": [
+            {
+              "id": "20-1",
+              "title": "Other Forms",
+              "order": 1
+            },
+            {
+              "id": "20-2",
+              "title": "Stylish Blog",
+              "order": 2
+            },
+            {
+              "id": "20-3",
+              "title": "Live Blog",
+              "order": 3
+            },
+            {
+              "id": "20-4",
+              "title": "More 404s",
+              "order": 4
+            },
+            {
+              "id": "20-5",
+              "title": "Extended Learning Log",
+              "order": 5
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

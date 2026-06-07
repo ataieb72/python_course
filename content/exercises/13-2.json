@@ -1,0 +1,20 @@
+{
+  "id": "13-2",
+  "chapter_id": 13,
+  "chapter_title": "Aliens!",
+  "title": "Better Stars",
+  "prompt_md": "## Exercise 13-2: Better Stars\n\nYou can make a more realistic star pattern by introducing\nrandomness when you place each star. Recall that you can get a random num-\nber like this:\nfrom random import randint\nrandom_number = randint(-10,10)\nThis code returns a random integer between \u221210 and 10. Using your code\nin Exercise 13-1, adjust each star\u2019s position by a random amount.\nMaking the Fleet Move\nNow let\u2019s make our fleet of aliens move to the right across the screen until\nit hits the edge, and then make it drop a set amount and move in the other\ndirection. We\u2019ll continue this movement until all aliens have been shot\ndown, one collides with the ship, or one reaches the bottom of the screen.\nLet\u2019s begin by making the fleet move to the right.\nMoving the Aliens Right\nTo move the aliens, we\u2019ll use an update() method in alien.py, which we\u2019ll\ncall for each alien in the group of aliens. First, add a setting to control the\nspeed of each alien:\n settings.py     def __init__(self):\n        --snip--\n        # Alien settings\n        self.alien_speed_factor = 1\nThen, use this setting to implement update():\n alien.py     def update(self):\n        \"\"\"Move the alien right.\"\"\"\nu         self.x += self.ai_settings.alien_speed_factor\nv         self.rect.x = self.x\nEach time we update an alien\u2019s position, we move it to the right by the\namount stored in alien_speed_factor . We track the alien\u2019s exact position\nwith the self.x attribute, which can hold decimal values u . We then use\nthe value of self.x to update the position of the alien\u2019s rect v.\n\nAliens!   277\nIn the main while loop, we have calls to update the ship and bullets.\nNow we need to update the position of each alien as well:\n alien_     # Start the main loop for the game.\n invasion.py     while True:\n        gf.check_events(ai_settings, screen, ship, bullets)\n        ship.update()\n        gf.update_bullets(bullets)\n        gf.update_aliens(aliens)\n        gf.update_screen(ai_settings, screen, ship, aliens, bullets)\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch13/ex_13_2.py"
+  },
+  "hints": [
+    "Implement the 'Better Stars' feature in your project files.",
+    "Reuse your game loop pattern \u2014 add sprites as Rect-based classes.",
+    "Group related sprites in a pygame.sprite.Group for batch updates."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 298
+}

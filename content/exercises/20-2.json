@@ -1,0 +1,20 @@
+{
+  "id": "20-2",
+  "chapter_id": 20,
+  "chapter_title": "Styling and Deploying an App",
+  "title": "Stylish Blog",
+  "prompt_md": "## Exercise 20-2: Stylish Blog\n\nUse Bootstrap to style the Blog project you created in\nChapter 19 .\ndeploying learning log\nNow that we have a professional-looking project, let\u2019s deploy it to a live\nserver so anyone with an internet connection can use it. We\u2019ll use Heroku,\na web-based platform that allows you to manage the deployment of web\napplications. We\u2019ll get Learning Log up and running on Heroku.\nThe process is slightly different on Windows than it is on Linux and\nOS X. If you\u2019re using Windows, check for notes in each section that specify\nwhat you\u2019ll need to do differently on your system.\nMaking a Heroku Account\nTo make an account, go to https://heroku.com/ and click one of the signup\nlinks. It\u2019s free to make an account, and Heroku has a free tier that allows\nyou to test your projects in live deployment.\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch20/ex_20_2.py"
+  },
+  "hints": [
+    "Follow the Django steps for 'Stylish Blog' in your local project.",
+    "Adjust templates or static files; verify the page in your local runserver.",
+    "Use {% extends %} and {% block %} to keep templates DRY."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 488
+}

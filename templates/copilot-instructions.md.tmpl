@@ -1,0 +1,87 @@
+# Copilot Instructions Template
+
+> This template is used by the **Onboard** skill to generate a project-specific `.github/copilot-instructions.md`. Variables in `{{BRACES}}` are replaced during onboarding.
+
+---
+
+```markdown
+# Copilot Instructions for {{PROJECT_NAME}}
+
+## Session Start
+
+At the beginning of every new session:
+
+1. **Run the bootstrap script**:
+   ```
+   {{BOOTSTRAP_COMMAND}}
+   ```
+2. **Read these documents** (in order):
+   | Priority | Document | Why |
+   |----------|----------|-----|
+   | 1 | `docs/backlog/README.md` | Project status dashboard |
+   | 2 | `docs/prd.md` | What to build |
+   | 3 | `docs/product-design.md` | How it looks |
+   | 4 | `docs/technical-design.md` | How it works |
+   | 5 | `docs/database-schema.md` | Data model |
+   | 6 | `docs/api-reference.md` | API surface |
+
+3. **Report status** — what's in progress, what's ready, any issues.
+
+## Project Overview
+
+{{PROJECT_DESCRIPTION}}
+
+## Working Style
+
+- **Step-by-step**: Walk through each task incrementally
+- **Decision-driven**: Present 2-4 options with pros/cons for choices
+- **Explain as you go**: Brief "why" for each action
+- **Test-Driven Development**: Write tests first (Red), implement (Green), refactor
+
+## Build & Test Commands
+
+### {{BACKEND_FRAMEWORK}}
+```bash
+{{BACKEND_BUILD_COMMAND}}
+{{BACKEND_TEST_COMMAND}}
+```
+
+### {{FRONTEND_FRAMEWORK}}
+```bash
+{{FRONTEND_BUILD_COMMAND}}
+{{FRONTEND_TEST_COMMAND}}
+```
+
+## Pre-Commit Verification (MANDATORY)
+
+```bash
+# 1. Backend build + tests
+{{BACKEND_BUILD_COMMAND}} && {{BACKEND_TEST_COMMAND}}
+
+# 2. Frontend build + lint + tests
+{{FRONTEND_BUILD_COMMAND}} && {{FRONTEND_LINT_COMMAND}} && {{FRONTEND_TEST_COMMAND}}
+
+# 3. E2E tests (if UI or API behavior changed)
+{{E2E_TEST_COMMAND}}
+```
+
+## Documentation Strategy
+
+Update docs **with every commit**:
+| Change | Update |
+|--------|--------|
+| New/changed endpoint | `docs/api-reference.md` |
+| New/changed model | `docs/database-schema.md` |
+| Setup/tooling changed | `docs/developer-guide.md` |
+| User-facing feature | `docs/user-guide.md` |
+| Behavior/scope changed | `docs/prd.md`, `docs/product-design.md`, `docs/technical-design.md` |
+
+## Workflow
+
+Task tracking lives in `docs/backlog/`:
+| File | Purpose |
+|------|---------|
+| `docs/backlog/README.md` | Status dashboard |
+| `docs/backlog/epics/F*.md` | One file per feature |
+| `docs/backlog/done/` | Completed epics |
+```

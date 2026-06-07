@@ -1,0 +1,20 @@
+{
+  "id": "18-4",
+  "chapter_id": 18,
+  "chapter_title": "Getting Started with Django",
+  "title": "Pizzeria",
+  "prompt_md": "## Exercise 18-4: Pizzeria\n\nStart a new project called pizzeria with an app called pizzas .\nDefine a model Pizza with a field called name, which will hold name values\nsuch as Hawaiian and Meat Lovers . Define a model called Topping with fields\ncalled pizza and name . The pizza field should be a foreign key to Pizza, and\nname should be able to hold values such as pineapple, Canadian bacon, and\nsausage .\nRegister both models with the admin site, and use the site to enter some\npizza names and toppings . Use the shell to explore the data you entered .\nmaking Pages: the l earning log home Page\nUsually, making web pages with Django consists of three stages: defining\nURLs, writing views, and writing templates. First, you must define patterns\nfor URLs. A URL pattern describes the way the URL is laid out and tells\nDjango what to look for when matching a browser request with a site URL\nso it knows which page to return.\nEach URL then maps to a particular view \u2014the view function retrieves\nand processes the data needed for that page. The view function often calls a\ntemplate, which builds a page that a browser can read. To see how this works,\nlet\u2019s make the home page for Learning Log. We\u2019ll define the URL for the\nhome page, write its view function, and create a simple template.\nBecause all we\u2019re doing is making sure Learning Log works as it\u2019s sup-\nposed to, we\u2019ll keep the page simple for now. A functioning web app is fun\nto style when it\u2019s complete; an app that looks good but doesn\u2019t work well\nis pointless. For now, the home page will display only a title and a brief\ndescription.\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch18/ex_18_4.py"
+  },
+  "hints": [
+    "Follow the Django steps for 'Pizzeria' in your local project.",
+    "Work in your Django project: models.py, views.py, or urls.py as prompted.",
+    "Run manage.py migrate after model changes; test in the Django shell."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 430
+}

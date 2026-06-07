@@ -1,0 +1,20 @@
+{
+  "id": "2-4",
+  "chapter_id": 2,
+  "chapter_title": "Variables and Simple Data Types",
+  "title": "Name Cases",
+  "prompt_md": "## Exercise 2-4: Name Cases\n\nStore a person\u2019s name in a variable, and then print that per-\nson\u2019s name in lowercase, uppercase, and titlecase .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch02/ex_2_4.py"
+  },
+  "hints": [
+    "Use name.lower(), name.upper(), and name.title().",
+    "Start with a variable assignment, then use print() or a string method.",
+    "Match the exact string the exercise expects, including capitalization."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 52
+}

@@ -1,0 +1,20 @@
+{
+  "id": "5-10",
+  "chapter_id": 5,
+  "chapter_title": "if Statements",
+  "title": "Checking Usernames",
+  "prompt_md": "## Exercise 5-10: Checking Usernames\n\nDo the following to create a program that simulates\nhow websites ensure that everyone has a unique username  .\n\u2022\t Make a list of five or more usernames called current_users .\n\u2022\t Make another list of five usernames called new_users . Make sure one or\ntwo of the new usernames are also in the current_users list .\n\u2022\t Loop through the new_users list to see if each new username has already\nbeen used . If it has, print a message that the person will need to enter a\nnew username . If a username has not been used, print a message saying\nthat the username is available .\n\u2022\t Make sure your comparison is case insensitive . If 'John' has been used,\n'JOHN' should not be accepted .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch05/ex_5_10.py"
+  },
+  "hints": [
+    "if username in reserved: print('change your username')",
+    "Write one if/elif chain for a single case before expanding.",
+    "Test both True and False branches with different variable values."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 108
+}

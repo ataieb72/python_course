@@ -1,0 +1,20 @@
+{
+  "id": "18-6",
+  "chapter_id": 18,
+  "chapter_title": "Getting Started with Django",
+  "title": "Pizzeria Home Page",
+  "prompt_md": "## Exercise 18-6: Pizzeria Home Page\n\nAdd a home page to the Pizzeria project you\nstarted in Exercise 18-4 (page 412) .\nBuilding additional Pages\nNow that we\u2019ve established a routine for building a page, we can start to\nbuild out the Learning Log project. We\u2019ll build two pages that display data:\na page that lists all topics and a page that shows all the entries for a particu -\nlar topic. For each of these pages, we\u2019ll specify a URL pattern, write a view\nfunction, and write a template. But before we do this, we\u2019ll create a base\ntemplate that all templates in the project can inherit from.\nTemplate Inheritance\nWhen building a website, you\u2019ll almost always require some elements to be\nrepeated on each page. Rather than writing these elements directly into\neach page, you can write a base template containing the repeated elements\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch18/ex_18_6.py"
+  },
+  "hints": [
+    "Follow the Django steps for 'Pizzeria Home Page' in your local project.",
+    "Work in your Django project: models.py, views.py, or urls.py as prompted.",
+    "Run manage.py migrate after model changes; test in the Django shell."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 430
+}

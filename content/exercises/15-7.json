@@ -1,0 +1,20 @@
+{
+  "id": "15-7",
+  "chapter_id": 15,
+  "chapter_title": "Generating Data",
+  "title": "Two D8s",
+  "prompt_md": "## Exercise 15-7: Two D8s\n\nCreate a simulation showing what happens if you roll two eight-\nsided dice 1000 times . Increase the number of rolls gradually until you start to\nsee the limits of your system\u2019s capabilities .\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch15/ex_15_7.py"
+  },
+  "hints": [
+    "Implement the 'Two D8s' feature in your project files.",
+    "Import matplotlib.pyplot as plt; plot a small dataset before scaling up.",
+    "Label axes and set an appropriate figure size for readability."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 354
+}

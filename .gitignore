@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+.pytest_cache/
+node_modules/
+frontend/dist/
+data/
+*.db
+.env
+backend/.env
+frontend/.env

@@ -1,0 +1,20 @@
+{
+  "id": "4-10",
+  "chapter_id": 4,
+  "chapter_title": "Working with Lists",
+  "title": "Slices",
+  "prompt_md": "## Exercise 4-10: Slices\n\nUsing one of the programs you wrote in this chapter, add several\nlines to the end of the program that do the following:\n\u2022\t Print the message, The first three items in the list are: . Then use a slice to\nprint the first three items from that program\u2019s list .\n\u2022\t Print the message, Three items from the middle of the list are: . Use a slice\nto print three items from the middle of the list .\n\u2022\t Print the message, The last three items in the list are: . Use a slice to print\nthe last three items in the list .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch04/ex_4_10.py"
+  },
+  "hints": [
+    "print(items[:3]) and print(items[2:5])",
+    "Use range() or slicing \u2014 print one item at a time to verify.",
+    "For large ranges, confirm the first and last values look correct."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 86
+}

@@ -1,0 +1,20 @@
+{
+  "id": "9-3",
+  "chapter_id": 9,
+  "chapter_title": "Classes",
+  "title": "Users",
+  "prompt_md": "## Exercise 9-3: Users\n\nMake a class called User . Create two attributes called first_name\nand last_name, and then create several other attributes that are typically stored\nin a user profile . Make a method called describe_user() that prints a summary\nof the user\u2019s information . Make another method called greet_user() that prints\na personalized greeting to the user .\nCreate several instances representing different users, and call both methods\nfor each user .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch09/ex_9_3.py"
+  },
+  "hints": [
+    "class User:\n    def __init__(self, first, last, username): ...",
+    "Define the class with __init__, then create an instance and call its methods.",
+    "For inheritance exercises, call super().__init__() in the child class."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 194
+}

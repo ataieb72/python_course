@@ -1,0 +1,22 @@
+{
+  "id": "10-11",
+  "chapter_id": 10,
+  "chapter_title": "Files and Exceptions",
+  "title": "Favorite Number",
+  "prompt_md": "## Exercise 10-11: Favorite Number\n\nWrite a program that prompts for the user\u2019s favorite\nnumber . Use json.dump() to store this number in a file . Write a separate pro-\ngram that reads in this value and prints the message, \u201cI know your favorite\nnumber! It\u2019s _____ .\u201d",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch10/ex_10_11.py"
+  },
+  "hints": [
+    "username = input('Name? ')\nwith open('username.json', 'w') as f: json.dump(username, f)",
+    "Use with open(...) as f \u2014 read or write one line at a time first.",
+    "Use try/except FileNotFoundError when reading files that may be missing."
+  ],
+  "requires_input": true,
+  "stdin_lines": [
+    "42"
+  ],
+  "pdf_page": 222
+}

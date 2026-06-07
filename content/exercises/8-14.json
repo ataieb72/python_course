@@ -1,0 +1,20 @@
+{
+  "id": "8-14",
+  "chapter_id": 8,
+  "chapter_title": "Functions",
+  "title": "Cars",
+  "prompt_md": "## Exercise 8-14: Cars\n\nWrite a function that stores information about a car in a diction -\nary . The function should always receive a manufacturer and a model name . It\nshould then accept an arbitrary number of keyword arguments  . Call the func-\ntion with the required information and two other name-value pairs, such as a\ncolor or an optional feature . Your function should work for a call like this one:\ncar = make_car('subaru', 'outback', color='blue', tow_package=True)\nPrint the dictionary that\u2019s returned to make sure all the information was\nstored correctly .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch08/ex_8_14.py"
+  },
+  "hints": [
+    "def make_car(manufacturer, model, **options):\n    ...",
+    "Define the function, call it once, and check the return value.",
+    "Use default parameter values where the exercise suggests them."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 166
+}

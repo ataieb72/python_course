@@ -1,0 +1,20 @@
+{
+  "id": "2-8",
+  "chapter_id": 2,
+  "chapter_title": "Variables and Simple Data Types",
+  "title": "Number Eight",
+  "prompt_md": "## Exercise 2-8: Number Eight\n\nWrite addition, subtraction, multiplication, and division\noperations that each result in the number 8  . Be sure to enclose your operations\nin print statements to see the results  . You should create four lines that look\nlike this:\nprint(5 + 3)\nYour output should simply be four lines with the number 8 appearing once\non each line .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch02/ex_2_8.py"
+  },
+  "hints": [
+    "print(8 + 8)",
+    "Start with a variable assignment, then use print() or a string method.",
+    "Match the exact string the exercise expects, including capitalization."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 52
+}

@@ -1,0 +1,20 @@
+{
+  "id": "3-11",
+  "chapter_id": 3,
+  "chapter_title": "Introducing Lists",
+  "title": "Intentional Error",
+  "prompt_md": "## Exercise 3-11: Intentional Error\n\nIf you haven\u2019t received an index error in one of your\nprograms yet, try to make one happen . Change an index in one of your pro-\ngrams to produce an index error . Make sure you correct the error before clos-\ning the program .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch03/ex_3_11.py"
+  },
+  "hints": [
+    "Try accessing an invalid index, then fix it before finishing.",
+    "Build a small list first, then loop or index into it.",
+    "Use descriptive list names and print each element on its own line."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 70
+}

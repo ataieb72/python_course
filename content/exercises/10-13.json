@@ -1,0 +1,22 @@
+{
+  "id": "10-13",
+  "chapter_id": 10,
+  "chapter_title": "Files and Exceptions",
+  "title": "Verify User",
+  "prompt_md": "## Exercise 10-13: Verify User\n\nThe final listing for remember_me.py assumes either that the\nuser has already entered their username or that the program is running for the\nfirst time . We should modify it in case the current user is not the person who\nlast used the program .\nBefore printing a welcome back message in greet_user(), ask the user if\nthis is the correct username . If it\u2019s not, call get_new_username() to get the correct\nusername .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch10/ex_10_13.py"
+  },
+  "hints": [
+    "Verify your remembered number appears in the first million digits of pi.",
+    "Use with open(...) as f \u2014 read or write one line at a time first.",
+    "Use try/except FileNotFoundError when reading files that may be missing."
+  ],
+  "requires_input": true,
+  "stdin_lines": [
+    "yes"
+  ],
+  "pdf_page": 222
+}

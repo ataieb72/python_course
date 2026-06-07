@@ -1,0 +1,20 @@
+{
+  "id": "3-8",
+  "chapter_id": 3,
+  "chapter_title": "Introducing Lists",
+  "title": "Seeing the World",
+  "prompt_md": "## Exercise 3-8: Seeing the World\n\nThink of at least five places in the world you\u2019d like to\nvisit .\n\u2022\t Store the locations in a list . Make sure the list is not in alphabetical order .\n\u2022\t Print your list in its original order . Don\u2019t worry about printing the list neatly,\njust print it as a raw Python list .\n\u2022\t Use sorted() to print your list in alphabetical order without modifying the\nactual list .\n\u2022\t Show that your list is still in its original order by printing it .\n\u2022\t Use sorted() to print your list in reverse alphabetical order without chang -\ning the order of the original list .\n\u2022\t Show that your list is still in its original order by printing it again .\n\u2022\t Use reverse() to change the order of your list . Print the list to show that its\norder has changed .\n\u2022\t Use reverse() to change the order of your list again . Print the list to show\nit\u2019s back to its original order .\n\u2022\t Use sort() to change your list so it\u2019s stored in alphabetical order . Print the\nlist to show that its order has been changed  .\n\u2022\t Use sort() to change your list so it\u2019s stored in reverse alphabetical order .\nPrint the list to show that its order has changed .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch03/ex_3_8.py"
+  },
+  "hints": [
+    "Try sorted(), reverse(), sort(), and print the list after each change.",
+    "Build a small list first, then loop or index into it.",
+    "Use descriptive list names and print each element on its own line."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 70
+}

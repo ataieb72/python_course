@@ -1,0 +1,20 @@
+{
+  "id": "9-5",
+  "chapter_id": 9,
+  "chapter_title": "Classes",
+  "title": "Login Attempts",
+  "prompt_md": "## Exercise 9-5: Login Attempts\n\nAdd an attribute called login_attempts to your User\nclass from Exercise 9-3 (page 166)  . Write a method called increment_\nlogin_attempts()  that increments the value of login_attempts by 1 . Write\nanother method called reset_login_attempts()  that resets the value of login_\nattempts to 0 .\nMake an instance of the User class and call increment_login_attempts()\nseveral times . Print the value of login_attempts to make sure it was incremented\nproperly, and then call reset_login_attempts() . Print login_attempts again to\nmake sure it was reset to 0 .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch09/ex_9_5.py"
+  },
+  "hints": [
+    "my_car.update_odometer(23)\nmy_car.increment_odometer()",
+    "Define the class with __init__, then create an instance and call its methods.",
+    "For inheritance exercises, call super().__init__() in the child class."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 194
+}

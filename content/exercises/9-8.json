@@ -1,0 +1,20 @@
+{
+  "id": "9-8",
+  "chapter_id": 9,
+  "chapter_title": "Classes",
+  "title": "Privileges",
+  "prompt_md": "## Exercise 9-8: Privileges\n\nWrite a separate Privileges class . The class should have one\nattribute, privileges, that stores a list of strings as described in Exercise 9-7 .\nMove the show_privileges() method to this class . Make a Privileges instance\nas an attribute in the Admin class . Create a new instance of Admin and use your\nmethod to show its privileges .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch09/ex_9_8.py"
+  },
+  "hints": [
+    "class IceCreamStand(Restaurant):\n    def __init__(self, name, flavors=[]): ...",
+    "Define the class with __init__, then create an instance and call its methods.",
+    "For inheritance exercises, call super().__init__() in the child class."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 194
+}

@@ -1,0 +1,20 @@
+{
+  "id": "6-12",
+  "chapter_id": 6,
+  "chapter_title": "Dictionaries",
+  "title": "Extensions",
+  "prompt_md": "## Exercise 6-12: Extensions\n\nWe\u2019re now working with examples that are complex enough\nthat they can be extended in any number of ways  . Use one of the example pro-\ngrams from this chapter, and extend it by adding new keys and values, chang-\ning the context of the program or improving the formatting of the output  .",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch06/ex_6_12.py"
+  },
+  "hints": [
+    "Use items() and a nested loop to print each city.",
+    "Create the dictionary, then loop with .items() to print pairs.",
+    "Use f-strings when printing dictionary items for readable output."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 128
+}

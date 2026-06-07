@@ -1,0 +1,20 @@
+{
+  "id": "18-1",
+  "chapter_id": 18,
+  "chapter_title": "Getting Started with Django",
+  "title": "New Projects",
+  "prompt_md": "## Exercise 18-1: New Projects\n\nTo get a better idea of what Django does, build a couple\nof empty projects and look at what it creates  . Make a new folder with a simple\nname, like InstaBook or FaceGram (outside of your learning_log  directory),\nnavigate to that folder in a terminal, and create a virtual environment  . Install\nDjango, and run the command django-admin.py startproject instabook .\n(make sure you include the dot at the end of the command) .\nLook at the files and folders this command creates, and compare them to\nLearning Log . Do this a few times until you\u2019re familiar with what Django creates\nwhen starting a new project . Then delete the project directories if you wish .\n",
+  "starter_code": "# Write your code here\n",
+  "grader": {
+    "type": "module",
+    "path": "graders/ch18/ex_18_1.py"
+  },
+  "hints": [
+    "Follow the Django steps for 'New Projects' in your local project.",
+    "Work in your Django project: models.py, views.py, or urls.py as prompted.",
+    "Run manage.py migrate after model changes; test in the Django shell."
+  ],
+  "requires_input": false,
+  "stdin_lines": [],
+  "pdf_page": 430
+}

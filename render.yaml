@@ -1,0 +1,21 @@
+# Render Blueprint — https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: python-crash-course
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: SERVE_STATIC
+        value: "true"
+      - key: EXECUTION_TIMEOUT_SEC
+        value: "5"
+      - key: PORT
+        value: "8080"
+      - key: CORS_ORIGINS
+        sync: false
+    disk:
+      name: app-data
+      mountPath: /app/data
+      sizeGB: 1
